@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tuva Eide – Portfolio</title>
+<meta name="description" content="Tuva Eide, industrial design engineer and economist. Portfolio with strategy, digital and physical projects.">
+<meta property="og:title" content="Tuva Eide – Portfolio">
+<meta property="og:description" content="Tuva Eide, industrial design engineer and economist. Portfolio with strategy, digital and physical projects.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Caveat:wght@500..700&amp;family=IBM+Plex+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;-webkit-font-smoothing:antialiased} *{box-sizing:border-box} :root{--m:clamp(16px,2.2vw,32px)} p,h1,h2,h3,dl,dd,ol,ul,figure,blockquote{margin:0} ol,ul{padding:0;list-style:none}
+a{color:#1E1E1E;text-decoration:none} a:hover{color:#1E1E1E} a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:3px} .u:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.lbl{font-size:14px;font-weight:400;letter-spacing:.06em;text-transform:uppercase;line-height:1.45}
+.tab,.tool{font:inherit;font-size:14px;letter-spacing:.06em;text-transform:uppercase;background:none;color:#1E1E1E;cursor:pointer;min-height:44px} .tab{border:0;border-bottom:1px solid transparent;padding:0} .tab.on{font-weight:800;border-bottom-color:#1E1E1E;background:#F8D92E;padding:0 10px}
+.tool{border:1px solid #1E1E1E;padding:0 16px;margin-left:-1px} .tool.on{background:#1E1E1E;color:#F4F4F2}
+.cat{font-size:clamp(36px,3vw,56px);font-weight:400;line-height:.95;letter-spacing:-.05em} .phd{position:sticky;top:0;z-index:1;background:#F4F4F2;padding-bottom:16px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px 32px} .intro{flex:0 1 280px;font-size:16px;line-height:1.4}
+.cols{display:flex;flex-direction:column;gap:clamp(48px,5vw,80px);margin-top:clamp(32px,4vw,56px)} .cols>div{display:flex;flex-direction:column;gap:clamp(48px,5vw,80px)}
+.hs{display:flex;height:clamp(600px,calc(100vh - 140px),920px)} .pend{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:clamp(40px,4vw,64px);padding:18px 0 4px;border-top:1px solid #1E1E1E;color:#1E1E1E;text-decoration:none} .pend b{font-weight:800} .pend .ar{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1.5px solid #1E1E1E;border-radius:50%;font-size:20px;line-height:1;transition:transform .35s cubic-bezier(.3,1.6,.5,1),background .2s} .pend:hover .ar,.pend:focus-visible .ar{transform:translateY(6px);background:#F8D92E} .pan{flex:1 1 0;min-width:0;overflow:hidden;scrollbar-width:thin} .hs .pan:hover,.hs .pan:focus-within,.pan.open{overflow-y:auto} .cat{transform-origin:0 100%;will-change:transform}
+@media (pointer:coarse){.pan{overflow-y:auto}}
+.card .ph{overflow:hidden;background:#E4E4E0} .card img,.card video{display:block;width:100%;height:auto;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.1,1)} .card:hover img,.card:hover video{transform:scale(1.03)} .ct{margin-top:16px;font-size:clamp(20px,1.7vw,26px);font-weight:400;letter-spacing:-.02em;line-height:1.15;transition:font-weight .5s} .card:hover .ct,.card:focus-visible .ct{font-weight:800}
+.ti{font-family:'Newsreader',Georgia,serif} .cs{margin-top:4px;font-weight:300;font-size:clamp(18px,1.5vw,22px);line-height:1.25} .story{font-weight:300;font-size:clamp(28px,3.6vw,58px);line-height:1.3;letter-spacing:-.03em} .an{position:relative;display:inline-block}
+.tb,.tp,.tx{font-family:'Inter',sans-serif;font-weight:800;letter-spacing:-.04em;font-size:.84em;line-height:1.05;display:inline-block} .tb{border:2px solid #F4F4F2;padding:.02em .22em} .tp{color:#1E1E1E;padding:.02em .25em} .tx{font-weight:900;text-transform:uppercase;border-bottom:.08em solid #F4F4F2}
+.ti{font-style:italic;font-weight:500;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.14em} .tm{font-family:'IBM Plex Mono',monospace;font-size:.68em;font-weight:600;letter-spacing:-.03em} .ts{font-family:'Caveat',cursive;font-size:1.05em;font-weight:700}
+.hl{color:#1E1E1E;padding:0 .14em;display:inline-block;transform:rotate(-1.2deg);line-height:1.12} .stk{display:inline-block;font-weight:900;font-size:1.15em;letter-spacing:-.05em;color:#1E1E1E;padding:0 .16em;transform:rotate(-5deg);line-height:1} .star{position:absolute;right:-.55em;top:-.55em;width:.5em;height:.5em}
+.ol{font-weight:900;text-transform:uppercase;letter-spacing:-.04em;font-size:.88em;color:transparent;-webkit-text-stroke:1.5px #F4F4F2} .hw{font-family:'Caveat',cursive;font-weight:700;font-size:1.25em;display:inline-block;transform:rotate(-3deg);line-height:1}
+.yr{display:inline-block;font-family:'Caveat',cursive;font-weight:700;font-size:.62em;line-height:1;letter-spacing:0;margin-left:.25em;padding:.05em .3em;border:2px solid currentColor;transform:rotate(-4deg) translateY(-.35em)}
+.nt{position:absolute;left:50%;bottom:100%;transform:translate(-50%,.15em) rotate(-4deg);font-family:'Caveat',cursive;font-size:.42em;font-weight:700;white-space:nowrap;line-height:1}
+.hd{overflow:visible} .hd.hy path{stroke-width:3.5} .hd.hyb path{stroke-width:6} .hd path{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke} .circ{position:absolute;left:-.35em;top:-.12em;width:calc(100% + .7em);height:calc(100% + .24em)} .scr{position:absolute;left:0;bottom:-.08em;width:100%;height:.3em}
+@media (max-width:760px){.hs{flex-direction:column;height:auto} .pan{flex:1 1 auto !important;overflow:visible !important;border-left:0 !important;padding:0 !important;margin-bottom:72px} .cols{flex-direction:column} .cols>.off{padding-top:0}}
+.bird.inv{filter:invert(1)} .bird{transform-origin:63.8% 77.3%;will-change:transform;background:url(assets/904eadd62c090876ea73a24780f378b0.png) 0 0/1200% 1000% no-repeat} .bird.var{background-image:url(assets/95859040987058acc6fe3d7d16a6062c.png);background-size:1200% 1200%;transform-origin:57.375% 85.8%} .sand{background:#E8D3B6 url(assets/4892fbdc9560ac4f7bab401ff4a113ec.jpg) center/cover no-repeat} .ld *{fill:none;stroke:#1E1E1E;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.mq{animation:mq 38s linear infinite} .mq:hover{animation-play-state:paused} @keyframes mq{to{transform:translateX(-50%)}} .sq{font-style:normal;font-size:.3em;vertical-align:.6em;margin:0 .5em}
+.ln{display:block;height:1px;background:#1E1E1E;transform:scaleX(0);transform-origin:0 50%;transition:transform 1.1s cubic-bezier(.2,.7,.1,1)} .on .ln{transform:scaleX(1)} .pf img{filter:grayscale(1);transition:filter .6s} .pf:hover img{filter:none}
+.cur{position:fixed;left:0;top:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#FFFFFF;mix-blend-mode:difference;pointer-events:none;z-index:100;display:none}
+@media (pointer:fine){.cc,.cc a,.cc button,.cc canvas{cursor:none} .cc .cur{display:block}} @media (pointer:coarse){.prev{display:none}}
+.fold{position:relative;display:block;padding-top:44px;color:#1E1E1E} .fold:hover{color:#1E1E1E} .fold-tab{position:absolute;z-index:3;top:0;left:0;height:46px;width:clamp(230px,24vw,340px);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 18px;background:#fff;border:1.5px solid #1E1E1E;border-bottom:0;border-radius:6px 0 0 0} .fold-tab::after{content:'';position:absolute;top:-1.5px;right:-30px;width:40px;height:calc(100% + 1.5px);background:#fff;border-top:1.5px solid #1E1E1E;border-right:1.5px solid #1E1E1E;border-radius:0 6px 0 0;transform:skewX(34deg);transform-origin:bottom left} .fold-paper{position:absolute;z-index:1;top:18px;left:clamp(260px,30vw,420px);right:clamp(40px,8vw,140px);height:80px;background:#FAFAF7;border:1.5px solid #1E1E1E;transform:rotate(-1.2deg);transition:transform .6s cubic-bezier(.3,1.5,.5,1)} .fold-paper::before{content:'';position:absolute;left:24px;right:40%;top:16px;height:2px;background:#1E1E1E;box-shadow:0 10px 0 #1E1E1E,0 20px 0 #1E1E1E} .fold:hover .fold-paper,.fold:focus-visible .fold-paper{transform:translateY(-18px) rotate(-2.4deg)} .fold-body{position:relative;z-index:2;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:16px;row-gap:32px;padding:clamp(28px,4vw,64px);background:#fff;border:1.5px solid #1E1E1E} .fold-img{overflow:hidden} .fold-img img{display:block;width:100%;height:auto;background:#E4E4E0;transition:transform .9s cubic-bezier(.2,.7,.1,1)} .fold:hover .fold-img img{transform:scale(1.035)} .fold .ar{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border:1.5px solid #1E1E1E;border-radius:50%;font-size:20px;transition:transform .35s cubic-bezier(.3,1.6,.5,1),background .2s} .fold:hover .ar,.fold:focus-visible .ar{transform:translateX(8px);background:#F8D92E}
+ .pan{scrollbar-width:none} .pan::-webkit-scrollbar{display:none} .path{font-size:clamp(40px,7.4vw,124px);font-weight:900;line-height:.9;letter-spacing:-.055em;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .12em} .st{appearance:none;border:0;background:none;padding:0;font:inherit;letter-spacing:inherit;color:#1E1E1E;opacity:.22;cursor:pointer;position:relative;transition:opacity .35s} .st:hover,.st.on{opacity:1} .st:focus-visible{outline:2px solid #1E1E1E;outline-offset:4px} .st::after{content:'';position:absolute;left:2%;right:2%;bottom:-.08em;height:.09em;background:#F8D92E;border-radius:.05em;transform:scaleX(0);transform-origin:0 50%;transition:transform .5s cubic-bezier(.2,.7,.1,1)} .st.on::after{transform:scaleX(1)} .pa{font-weight:200;opacity:.22} .sd{grid-area:1/1;opacity:0;transform:translateY(10px);transition:opacity .35s,transform .5s cubic-bezier(.2,.7,.1,1);pointer-events:none} .sd.on{opacity:1;transform:none;pointer-events:auto} .qt{grid-area:1/1;opacity:0;transform:translateY(10px);transition:opacity .35s,transform .5s cubic-bezier(.2,.7,.1,1);pointer-events:none;visibility:hidden} .qt.on{opacity:1;transform:none;pointer-events:auto;visibility:visible} .qb{appearance:none;background:none;border:1px solid #1E1E1E;padding:10px 14px;cursor:pointer;opacity:.35;transition:opacity .25s,background .25s;min-height:44px} .qb:hover,.qb.on{opacity:1} .qb.on{background:#fff}
+ .awf img{transition:transform .8s cubic-bezier(.2,.7,.1,1)} .awf:hover img{transform:scale(1.04)} @media (max-width:760px){.aw{flex-wrap:wrap} .aw>.awf{flex:1 1 45% !important}}
+ .mcta{display:inline-flex;align-items:center;gap:16px;font-size:clamp(20px,1.8vw,28px);font-weight:800;letter-spacing:-.02em;color:#1E1E1E} .mcta .ar{display:inline-flex;align-items:center;justify-content:center;width:clamp(56px,5vw,76px);height:clamp(56px,5vw,76px);border:1.5px solid #1E1E1E;border-radius:50%;font-size:clamp(22px,2vw,30px);font-weight:300;transition:transform .35s cubic-bezier(.3,1.6,.5,1),background .2s} .mcta:hover .ar,.mcta:focus-visible .ar{transform:translateX(10px);background:#F8D92E}
+@media (max-width:760px){.fold-body>*{grid-column:1/-1 !important} .fold-paper{display:none} .g12>*{grid-column:1/-1 !important} .row{grid-template-columns:36px 1fr auto} .row .pt{grid-column:2} .row .c1,.row .c2{display:none} .row .c3{grid-column:3}}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em} .w>span{display:inline-block;} .rvon .w>span{transform:translateY(110%);transition:transform 1.1s cubic-bezier(.16,.84,.3,1);transition-delay:calc(var(--i) * 40ms)} .rvon .in .w>span{transform:none} .rvon .fu{opacity:0;transform:translateY(32px);transition:opacity 1s ease,transform 1.2s cubic-bezier(.16,.84,.3,1)} .rvon .fu.in{opacity:1;transform:none} @media (prefers-reduced-motion:reduce){.w>span,.fu{transform:none !important;opacity:1 !important}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+</style>
+</head>
+<body>
+<div id="dc-root">
+
+<div id="top" data-dc-ref="rootRef" class="{{curCls}}" style="background: #F4F4F2; color: #1E1E1E; font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-optical-sizing: auto; overflow-x: clip; min-height: 100vh">
+
+<header style="position: sticky; top: 0; z-index: 40; background: #F4F4F2; border-bottom: 1px solid #1E1E1E">
+<div style="padding: 0 var(--m); min-height: 52px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 24px">
+<a href="#top" class="lbl" style="font-size: 15px"><strong style="font-weight: 800">Tuva Eide</strong></a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 0 24px">
+<a href="#work" class="lbl u" style="padding: 14px 0">Work</a>
+<a href="#skills" class="lbl u" style="padding: 14px 0">Skills</a>
+<a href="about.html" class="lbl u" style="padding: 14px 0">About</a>
+<a href="#contact" class="lbl u" style="padding: 14px 0">Contact</a>
+</nav>
+</div>
+</header>
+
+<section data-dc-ref="heroRef" aria-label="Introduction" style="position: relative; padding: clamp(40px, 5vw, 72px) var(--m) 0">
+<p class="lbl" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-bottom: clamp(88px, 10vw, 150px)"><span>Welcome to my portfolio</span><span>It’s {{clock}} here in Barcelona</span></p>
+<div data-dc-ref="birdsRef" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; z-index: 50">
+<sc-for list="{{birds}}" as="b" hint-placeholder-count="5">
+<div class="bird" style="position: absolute; left: 0; top: 0; width: 96px; height: 96px; opacity: 0"></div>
+</sc-for>
+</div>
+<h1 aria-label="Hi, I’m Tuva." style="font-size: 16vw; font-weight: 500; line-height: 0.73; letter-spacing: -0.05em; white-space: nowrap">
+<span data-dc-ref="wordRef" aria-hidden="true" style="display: inline-block"><span style="font-weight: 200"><span data-perch="0.16">H</span>i, <span data-perch="0.5">I</span>’m </span><span data-perch="0.5">T</span><span data-perch="0.24">u</span><span data-perch="0.82">v</span>a<span style="letter-spacing: 0">.</span><span data-dc-ref="baseRef" style="display: inline-block; width: 0; height: 0"></span></span>
+</h1>
+<div class="g12" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 16px; row-gap: 40px; margin-top: clamp(40px, 5vw, 80px); padding-bottom: clamp(72px, 9vw, 140px); align-items: end">
+<div style="grid-column: 1 / span 7; display: flex; flex-direction: column; gap: clamp(20px, 2.4vw, 36px)">
+<p style="font-size: clamp(26px, 3.1vw, 48px); font-weight: 800; line-height: 1.04; letter-spacing: -0.03em">Industrial design engineer and economist.</p>
+<p style="font-size: clamp(22px, 2.4vw, 36px); font-weight: 300; line-height: 1.18; letter-spacing: -0.02em; max-width: 30ch">I look for <span>the root of the problem</span>, then design what solves it.</p>
+<p class="lbl" style="display: flex; flex-wrap: wrap; gap: 8px 28px; padding-top: 14px; border-top: 1px solid #1E1E1E"><span>MSc industrial design, NTNU</span><span>BSc economics, NHH</span><span>Exchange, ELISAVA Barcelona</span><span>Bekk, from January 2028</span><span>Winner, Bekk UXCUP 2025</span></p>
+</div>
+<figure class="pf" style="grid-column: 9 / span 4">
+<img src="assets/674b4275aea1e4a5215102baf55b9556.jpg" alt="Portrait of Tuva Eide" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: #E4E4E0">
+</figure>
+</div>
+</section>
+
+<div aria-hidden="true" style="overflow: hidden; border-top: 1px solid #1E1E1E; border-bottom: 1px solid #1E1E1E; padding: clamp(14px, 1.6vw, 24px) 0">
+<div class="mq" style="display: flex; width: max-content; font-size: clamp(32px, 5vw, 80px); font-weight: 300; line-height: 1; letter-spacing: -0.04em; white-space: nowrap">
+<span style="padding-right: 0.4em"><b style="font-weight: 500">Industrial design</b><i class="sq">■</i>Engineering<i class="sq">■</i><b style="font-weight: 500">Economics</b><i class="sq">■</i>Problems<i class="sq">■</i><b style="font-weight: 500">Roots</b><i class="sq">■</i>Solutions<i class="sq">■</i></span>
+<span style="padding-right: 0.4em"><b style="font-weight: 500">Industrial design</b><i class="sq">■</i>Engineering<i class="sq">■</i><b style="font-weight: 500">Economics</b><i class="sq">■</i>Problems<i class="sq">■</i><b style="font-weight: 500">Roots</b><i class="sq">■</i>Solutions<i class="sq">■</i></span>
+</div>
+</div>
+
+
+
+<section id="work" data-dc-ref="workRef" aria-labelledby="work-title" style="margin-top: clamp(72px, 9vw, 140px); border-top: 1px solid #1E1E1E; padding-top: 14px; scroll-margin-top: 52px">
+<div style="padding: 0 var(--m); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px">
+<h2 id="work-title" class="lbl" style="font-weight: 800">Work</h2>
+</div>
+<div class="hs" data-dc-ref="hsRef" style="margin: clamp(36px, 4.5vw, 64px) var(--m) clamp(72px, 9vw, 140px)">
+
+<section class="pan" aria-labelledby="cat-sd" style="padding-right: clamp(20px, 2.4vw, 40px)">
+<div class="phd"><h3 id="cat-sd" class="cat">Strategy &amp; Digital</h3><p class="intro"><span class="lbl">(03)</span></p></div>
+<div class="cols">
+<div>
+<a class="card" href="bekk-moller.html"><div class="ph"><img src="assets/e90ccccc63884f0319cc3fb2be36e462.jpg" alt="Self-service key boxes outside a Møller workshop"></div><p class="ct">Ready before you even arrive</p><p class="cs">Bekk × Møller Bilhold, check-in flow (2026)</p></a>
+<a class="card" href="relevio.html"><div class="ph"><img src="assets/acf5acdffc1dcf5b78ff946d9e5ed343.jpg" alt="Relevio’s new website and photography"></div><p class="ct">One story for patients, doctors and investors</p><p class="cs">Relevio, website and investor pitch (2025)</p></a>
+<a class="card" href="politiet.html"><div class="ph"><img src="assets/f7f5e5da3c5447deda6eafe5912f2888.jpg" alt="The IFM concept for Politiet"></div><p class="ct">Making invisible boats visible</p><p class="cs">Politiet / Grensevakten, service design (2026)</p></a>
+</div>
+</div>
+</section>
+
+<section class="pan" aria-labelledby="cat-p" style="border-left: 1px solid #1E1E1E; padding-left: clamp(20px, 2.4vw, 40px)">
+<div class="phd"><h3 id="cat-p" class="cat">Physical</h3><p class="intro"><span class="lbl">(03)</span></p></div>
+<div class="cols">
+<div>
+<a class="card" href="gotta-catch-em-all.html"><div class="ph"><img src="assets/5f7b68aa980cf82118e1a834a23f7bd4.jpg" alt="The finished arcade game"></div><p class="ct">Five designers, a real arcade game</p><p class="cs">Gotta Catch ’Em All, mechatronics (2025)</p></a>
+<a class="card" href="magisk-krets.html"><div class="ph"><img src="assets/4cf7ecb01881d27f900e9f9aa449b0c2.jpg" alt="The Magisk krets exhibit"></div><p class="ct">Where science feels like magic</p><p class="cs">Magisk krets, interactive exhibit for children (2025)</p></a>
+<a class="card" href="gaming-controller.html"><div class="ph"><img src="assets/bf875a0a7f61a98f6c9889ce2b3ecfe7.jpg" alt="Render of the gaming controller"></div><p class="ct">Ergonomics is empathy with numbers attached</p><p class="cs">Gaming controller, Fusion 360 and KeyShot (2024)</p></a>
+</div>
+</div>
+</section>
+
+</div>
+</section>
+
+<section id="skills" data-dc-ref="skillsRef" aria-labelledby="skills-title" style="position: relative; margin: clamp(72px, 9vw, 150px) var(--m) 0; padding-top: 14px; border-top: 1px solid #1E1E1E; scroll-margin-top: 52px">
+<div class="g12" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 16px; row-gap: 32px">
+<h2 id="skills-title" class="lbl" style="grid-column: 1 / -1; font-weight: 800">Skills and tools</h2>
+<div style="grid-column: 1 / -1">
+<p data-fu class="fu" style="max-width: 34ch; font-size: clamp(22px, 2.4vw, 36px); font-weight: 300; line-height: 1.18; letter-spacing: -0.02em">I start by <span>talking to people</span>, then sketch and test quickly in <b style="font-weight: 700">Figma</b>. Websites I build in <b style="font-weight: 700">Framer</b>, physical ideas in <b style="font-weight: 700">Fusion 360</b> and as real prototypes. Three years of economics at NHH mean I always keep <span>the business case</span> in view.</p>
+<div data-dc-ref="wireRef" data-fu class="skc fu" style="margin-top: clamp(40px, 5vw, 72px); display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 32px 16px"><div style="padding-top: 14px; border-top: 1px solid #1E1E1E"><h3 class="lbl" style="font-weight: 800">Research</h3><ul style="margin-top: 14px; display: flex; flex-direction: column; gap: 6px; font-size: clamp(17px, 1.35vw, 20px); line-height: 1.35"><li>Interviews</li><li>Workshops</li><li>Miro</li></ul></div><div style="padding-top: 14px; border-top: 1px solid #1E1E1E"><h3 class="lbl" style="font-weight: 800">Design</h3><ul style="margin-top: 14px; display: flex; flex-direction: column; gap: 6px; font-size: clamp(17px, 1.35vw, 20px); line-height: 1.35"><li>Sketching</li><li>Figma</li><li>Claude Design</li></ul></div><div style="padding-top: 14px; border-top: 1px solid #1E1E1E"><h3 class="lbl" style="font-weight: 800">Build</h3><ul style="margin-top: 14px; display: flex; flex-direction: column; gap: 6px; font-size: clamp(17px, 1.35vw, 20px); line-height: 1.35"><li>Framer</li><li>Fusion 360 and KeyShot</li><li>Physical prototypes</li></ul></div><div style="padding-top: 14px; border-top: 1px solid #1E1E1E"><h3 class="lbl" style="font-weight: 800">Business</h3><ul style="margin-top: 14px; display: flex; flex-direction: column; gap: 6px; font-size: clamp(17px, 1.35vw, 20px); line-height: 1.35"><li>Market analysis</li><li>Business cases</li><li>Investor pitches</li></ul></div></div>
+<p class="lbl" style="margin-top: clamp(28px, 3vw, 44px)">I work in Norwegian and English.</p>
+</div>
+</div>
+<div data-dc-ref="birds2Ref" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; z-index: 3"><div class="bird" style="position: absolute; left: 0; top: 0; width: 64px; height: 64px; opacity: 0"></div><div class="bird" style="position: absolute; left: 0; top: 0; width: 64px; height: 64px; opacity: 0"></div></div>
+</section>
+
+<section id="about" aria-labelledby="about-title" style="padding: clamp(72px, 9vw, 150px) var(--m); scroll-margin-top: 52px">
+<div class="g12" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 16px; row-gap: 32px; padding-top: 14px; border-top: 1px solid #1E1E1E">
+<h2 id="about-title" class="lbl" style="grid-column: 1 / -1; font-weight: 800">More about me</h2>
+<div style="grid-column: 1 / -1">
+<p data-fu class="fu" style="font-size: clamp(48px, 9vw, 150px); font-weight: 400; line-height: 0.9; letter-spacing: -0.06em">NHH <span aria-hidden="true" style="font-weight: 200">→</span><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">to</span> NTNU.</p>
+<div style="margin-top: clamp(32px, 4vw, 56px); display: flex; flex-wrap: wrap; gap: clamp(32px, 4vw, 64px); align-items: flex-end; justify-content: space-between">
+<div data-fu class="fu" style="flex: 1 1 420px; max-width: 34ch"><p style="font-size: clamp(22px, 2.4vw, 36px); font-weight: 300; line-height: 1.18; letter-spacing: -0.02em">I started out reading balance sheets, then moved to design and <span>brought the business side with me</span>.</p><p class="lbl" style="margin-top: clamp(20px, 2vw, 28px)">My story · What colleagues say · UXCUP 2025</p></div>
+<a href="about.html" class="mcta"><span>Get to know me</span><span class="ar" aria-hidden="true">→</span></a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact" aria-labelledby="contact-title" style="padding: 0 var(--m) clamp(72px, 9vw, 140px); scroll-margin-top: 52px">
+<div class="g12" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 16px; row-gap: 32px; padding-top: 14px; border-top: 1px solid #1E1E1E">
+<h2 id="contact-title" class="lbl" style="grid-column: 1 / -1; font-weight: 800">Say hi</h2>
+<div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: clamp(28px, 3vw, 48px)">
+<a data-fu href="mailto:tuvacfeide@gmail.com" class="u fu" style="font-size: clamp(30px, 5.6vw, 96px); font-weight: 400; line-height: 0.95; letter-spacing: -0.05em; overflow-wrap: anywhere"><span>tuvacfeide@gmail.com</span></a>
+<ul class="lbl" style="display: flex; flex-wrap: wrap; gap: 8px 40px">
+<li><a href="https://www.linkedin.com/in/[your-profile]" class="u" style="display: inline-block; padding: 12px 0; font-weight: 800">LinkedIn ↗</a></li>
+<li><a href="Tuva-Eide-CV.pdf" target="_blank" rel="noopener" class="u" style="display: inline-block; padding: 12px 0; font-weight: 800">Download CV (PDF) ↓</a></li>
+<li style="padding: 12px 0">Barcelona / Trondheim</li>
+</ul>
+</div>
+</div>
+</section>
+
+<footer aria-label="Feed the birds and site information">
+<div style="padding: 0 var(--m); border-top: 1px solid #1E1E1E; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; min-height: 64px">
+<p class="lbl"><strong style="font-weight: 800">Feed the birds</strong> before you go.</p>
+<div style="display: flex; padding: 10px 0"><button type="button" class="tool" data-dc-on="click:sweep">Sweep up</button></div>
+</div>
+<div data-dc-ref="feedRef" style="position: relative; height: clamp(280px, 30vw, 440px); border-top: 1px solid #1E1E1E; border-bottom: 1px solid #1E1E1E">
+<canvas data-dc-ref="seedRef" aria-label="Feeding area. Click or tap to scatter seeds, and birds fly in to eat them." style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; cursor: crosshair"></canvas>
+<div data-dc-ref="feedBirdsRef" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; z-index: 3"><div class="bird" style="position: absolute; left: 0; top: 0; width: 64px; height: 64px; opacity: 0"></div><div class="bird" style="position: absolute; left: 0; top: 0; width: 64px; height: 64px; opacity: 0"></div><div class="bird" style="position: absolute; left: 0; top: 0; width: 64px; height: 64px; opacity: 0"></div><div class="bird" style="position: absolute; left: 0; top: 0; width: 64px; height: 64px; opacity: 0"></div></div>
+</div>
+<div class="lbl" style="padding: 18px var(--m) 22px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px">
+<span>© 2026 Tuva Eide</span>
+<span>Industrial design × business</span>
+<a href="#top" class="u">Back to top ↑</a>
+</div>
+</footer>
+
+<div data-dc-ref="curRef" class="cur" aria-hidden="true" data-locked=""></div>
+</div>
+</div>
+<script src="dc-lite.js"></script>
+<script>
+/* Tuva Eide portfolio, home.
+   Interactions: hero word fitted to width, birds that take off near the cursor,
+   filterable project index with count-up numbers and a cursor-following preview,
+   custom cursor, and a footer where you scatter seeds and the birds come to eat.
+   All motion respects prefers-reduced-motion (static birds, no lag, shapes settle instantly). */
+class Component extends DCLogic {
+  state = { filter: 'all', hover: null, countP: 0, q: 0 };
+
+  ref(n) {
+    this._rf = this._rf || {}; this._el = this._el || {};
+    if (!this._rf[n]) this._rf[n] = (el) => { this._el[n] = el; };
+    return this._rf[n];
+  }
+
+  renderVals() {
+    const s = this.state || {};
+    const f = s.filter || 'all';
+    const cp = s.countP || 0;
+    const n = {}, hv = {}, h = {}, t = {}, pr = {}, fl = {};
+    // Project index numbers count up from 00, staggered row by row.
+    'abcdef'.split('').forEach((k, i) => {
+      const p = Math.max(0, Math.min(1, (cp - i * 0.07) / 0.58));
+      n[k] = String(Math.round((i + 1) * p)).padStart(2, '0');
+    });
+    ['politiet', 'moller', 'relevio', 'controller', 'gotta', 'magisk'].forEach((id) => {
+      hv[id] = s.hover === id;
+      h[id] = () => this.setState({ hover: id });
+    });
+    ['all', 'strategy', 'digital', 'physical'].forEach((k) => {
+      t[k] = f === k ? 'on' : '';
+      pr[k] = String(f === k);
+      fl[k] = () => this.setState({ filter: k });
+    });
+    const count = Math.max(0, Math.min(10, Number(this.props.birds ?? 5)));
+    // Quotes: one at a time, picked by logo.
+    const q = s.q ?? 0, qCls = {}, qPr = {}, qGo = {};
+    [0, 1].forEach((k) => { qCls['q' + k] = q === k ? 'on' : ''; qPr['q' + k] = String(q === k); qGo['q' + k] = () => { if ((this.state || {}).q !== k) this.setState({ q: k }); }; });
+    return {
+      accent: this.props.accent ?? '#F8D92E',
+      clock: this.clock(),
+      procCls: s.procOn ? 'on' : '',
+      procRef: this.ref('proc'),
+      curCls: this.props.customCursor === false ? '' : 'cc',
+      birds: Array.from({ length: count }, (_, i) => ({ i })),
+      n, hv, h, t, pr, fl,
+      hOff: () => this.setState({ hover: null }),
+      showS: f === 'all' || f === 'strategy',
+      showD: f === 'all' || f === 'digital',
+      showP: f === 'all' || f === 'physical',
+      sweep: () => this.sweepSeeds(),
+      ...Object.fromEntries([['qCls', qCls], ['qPr', qPr], ['qGo', qGo]].flatMap(([nm, o]) => Object.keys(o).map((k) => [nm + '_' + k, o[k]]))),
+      rootRef: this.ref('root'), heroRef: this.ref('hero'), birdsRef: this.ref('birds'), skillsRef: this.ref('skills'), birds2Ref: this.ref('birds2'), wireRef: this.ref('wire'),
+      wordRef: this.ref('word'), baseRef: this.ref('base'), workRef: this.ref('work'), hsRef: this.ref('hs'),
+      prevRef: this.ref('prev'), curRef: this.ref('cur'),
+      feedRef: this.ref('feed'), seedRef: this.ref('seed'), feedBirdsRef: this.ref('feedBirds')
+    };
+  }
+
+  // Local time in Barcelona, refreshed every 20 seconds.
+  clock() {
+    try { return new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', hour: '2-digit', minute: '2-digit' }).format(new Date()); }
+    catch (e) { return '[time]'; }
+  }
+
+  componentDidMount() {
+    this.setupReveal();
+    const w = window, E = this._el || {};
+    this.rm = !!(w.matchMedia && w.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    if (!this.rm) (this._varImg = new Image()).src = 'assets/95859040987058acc6fe3d7d16a6062c.png'; // second bird sheet, loaded up front so it never flashes
+    this.mouse = { x: -300, y: -300 };
+    this.cur = { x: -300, y: -300, s: 1, ts: 1 };
+    this.pv = { x: -600, y: -600 };
+    this.onMove = (e) => { this.mouse.x = e.clientX; this.mouse.y = e.clientY; this.poke(e.clientX, e.clientY); };
+    this.onOver = (e) => {
+      const el = e.target && e.target.closest ? e.target.closest('a,button,canvas') : null;
+      this.cur.ts = !el ? 1 : el.tagName === 'CANVAS' ? 0.6 : 3.6;
+    };
+    w.addEventListener('pointermove', this.onMove, { passive: true });
+    w.addEventListener('pointerdown', this.onMove, { passive: true });
+    w.document.addEventListener('pointerover', this.onOver);
+    this.lastW = 0;
+    if (w.ResizeObserver && E.hero) { this.ro = new ResizeObserver(() => this.fit()); this.ro.observe(E.hero); }
+    this.fit();
+    if (w.document.fonts && w.document.fonts.ready) w.document.fonts.ready.then(() => { this.lastW = 0; this.fit(); });
+    this.setupCount();
+    this.setupFeed();
+    this.setupPanels();
+    this.tick = setInterval(() => this.forceUpdate(), 20000);
+    // "How I work": the connecting lines draw in when the section scrolls into view.
+    if (this.rm || !window.IntersectionObserver || !E.proc) this.setState({ procOn: true });
+    else {
+      this.pio = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { this.setState({ procOn: true }); this.pio.disconnect(); } }, { threshold: 0.3 });
+      this.pio.observe(E.proc);
+    }
+    const loop = (tm) => { this.frame(tm); this.raf = requestAnimationFrame(loop); };
+    this.raf = requestAnimationFrame(loop);
+  }
+
+  /* Words slide up and blocks fade in as they come into view, the same as on the project pages. */
+  setupReveal() {
+    const els = Array.from(document.querySelectorAll('[data-rv], [data-fu]'));
+    if (!window.IntersectionObserver) return; // without it, everything simply stays visible
+    document.documentElement.classList.add('rvon');
+    this.rio = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); this.rio.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    els.forEach((el) => this.rio.observe(el));
+  }
+
+  componentDidUpdate(pp) {
+    if (pp.birds !== this.props.birds) this.layoutBirds();
+  }
+
+  componentWillUnmount() {
+    const w = window;
+    if (this.rio) this.rio.disconnect();
+    cancelAnimationFrame(this.raf); cancelAnimationFrame(this.craf); clearTimeout(this.ct); clearInterval(this.tick);
+    if (this.pio) this.pio.disconnect();
+    w.removeEventListener('pointermove', this.onMove);
+    w.removeEventListener('pointerdown', this.onMove);
+    w.document.removeEventListener('pointerover', this.onOver);
+    if (this.ro) this.ro.disconnect();
+    if (this.sro) this.sro.disconnect();
+    if (this.io) this.io.disconnect();
+  }
+
+  /* ---------- Hero: scale the word so it fills the grid width edge to edge ---------- */
+  fit() {
+    const E = this._el || {};
+    if (!E.hero || !E.word) return;
+    const cs = getComputedStyle(E.hero);
+    const W = E.hero.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    if (W <= 0 || Math.abs(W - this.lastW) < 0.5) return;
+    this.lastW = W;
+    const h1 = E.word.parentNode;
+    h1.style.fontSize = '100px';
+    const ww = E.word.getBoundingClientRect().width;
+    if (ww > 0) h1.style.fontSize = (100 * W / ww).toFixed(3) + 'px';
+    this.layoutBirds();
+  }
+
+  /* ---------- Birds: perch points sit on the tops of the letters ---------- */
+  // Two birds sitting on the line above the Skills section.
+  layoutBirds2() {
+    const E = this._el || {};
+    if (!E.skills || !E.birds2) return;
+    const sr = E.skills.getBoundingClientRect();
+    const S = this.birdS || 64, old = this.birds2 || [];
+    this.birds2 = Array.from(E.birds2.querySelectorAll('.bird')).map((el, i) => {
+      const px = sr.width * [0.74, 0.8][i % 2], py = 0;
+      el.style.width = S + 'px'; el.style.height = S + 'px';
+      const b = old[i] && old[i].el === el ? old[i] : { mode: 'perch', dir: i ? -1 : 1, vx: 0, vy: 0, sc: 1, f: -1, ph: Math.random() * 8000, fps: 10 + Math.random() * 4 };
+      Object.assign(b, { el, host: E.skills, px, py, S }); this.sizeBird(b);
+      if (b.mode === 'perch') { b.x = px; b.y = py; b.sc = 1; this.setFrame(b, 0); el.style.opacity = '1'; }
+      this.place(b);
+      return b;
+    });
+  }
+
+  allBirds() { return (this.birdsS || []).concat(this.birds2 || [], this.birdsF || []); }
+
+  layoutBirds() {
+    const E = this._el || {};
+    this.layoutBirds1(); this.layoutBirds2(); this.layoutFeed();
+  }
+
+  layoutBirds1() {
+    const E = this._el || {};
+    if (!E.hero || !E.word || !E.birds) return;
+    const hr = E.hero.getBoundingClientRect();
+    const fs = parseFloat(getComputedStyle(E.word.parentNode).fontSize) || 100;
+    const baseY = (E.base ? E.base.getBoundingClientRect().bottom : E.word.getBoundingClientRect().bottom) - hr.top;
+    const capTop = baseY - 0.727 * fs; // Inter cap height; x-height is 0.546
+    const pts = [];
+    E.word.querySelectorAll('[data-perch]').forEach((sp) => {
+      const r = sp.getBoundingClientRect();
+      const mc = this._mc || (this._mc = document.createElement('canvas').getContext('2d'));
+      const st = getComputedStyle(sp), ch = (sp.textContent || 'H').trim().charAt(0) || 'H';
+      mc.font = st.fontStyle + ' ' + st.fontWeight + ' 100px ' + st.fontFamily;
+      const asc = mc.measureText(ch).actualBoundingBoxAscent;
+      const top = asc > 0 ? baseY - asc / 100 * fs : capTop;
+      (sp.getAttribute('data-perch') || '0.5').split(',').forEach((fr) => pts.push({ x: r.left - hr.left + parseFloat(fr) * r.width, y: top }));
+    });
+    if (!pts.length) {
+      const r = E.word.getBoundingClientRect();
+      for (let k = 0; k < 8; k++) pts.push({ x: r.left - hr.left + r.width * (0.08 + k * 0.12), y: capTop });
+    }
+    const order = pts.map((_, i) => i).sort((a, b) => ((a * 0.618) % 1) - ((b * 0.618) % 1));
+    const S = Math.max(38, Math.min(88, fs * 0.25)); // sprite box; the perched bird is ~80% of it
+    this.birdS = S;
+    const els = E.birds.querySelectorAll('.bird');
+    const old = this.birdsS || [];
+    this.birdsS = Array.from(els).map((el, i) => {
+      const k = order[i % order.length], extra = Math.floor(i / pts.length);
+      const px = pts[k].x + (extra ? (extra % 2 ? 1 : -1) * Math.ceil(extra / 2) * S * 0.6 : 0), py = pts[k].y;
+      el.style.width = S + 'px'; el.style.height = S + 'px';
+      const prev = old[i] && old[i].el === el ? old[i] : null;
+      const b = prev || { mode: 'perch', dir: Math.random() < 0.5 ? -1 : 1, vx: 0, vy: 0, sc: 1, f: -1, ph: Math.random() * 8000, fps: 10 + Math.random() * 4 };
+      Object.assign(b, { el, host: E.hero, px, py, S }); this.sizeBird(b);
+      if (b.mode === 'perch') { b.x = px; b.y = py; b.sc = 1; this.setFrame(b, 0); el.style.opacity = '1'; }
+      this.place(b);
+      return b;
+    });
+  }
+
+  /* Line-drawn bird sprite (from Tuva's video): 113 frames in a 12 x 10 grid.
+     0–51  = standing and looking around (12 fps, played back and forth while perched)
+     52–104 = take-off into flight, seen from the front (24 fps)
+     105–112 = front-view wingbeat loop.
+     The bird faces right in the video, so dir 1 = facing right. Its feet sit at 63.8% / 77.3% of the frame. */
+  setFrame(b, i) {
+    if (b.f === i) return;
+    b.f = i;
+    b.el.style.backgroundPosition = ((i % 12) * 100 / 11).toFixed(3) + '% ' + (Math.floor(i / 12) * 100 / 9).toFixed(3) + '%';
+  }
+
+  // Idle: look around, back and forth through frames 0–51, each bird at its own pace.
+  idleFrame(b, tm) {
+    const n = Math.floor((tm + b.ph) / (1000 / b.fps)) % 102;
+    return n < 52 ? n : 101 - n;
+  }
+
+  /* Take-off sheet (from Tuva's two newer videos): 138 frames in a 12 x 12 grid, bigger cell so the wings fit.
+     Same bird, same size as the sitting sheet; in this cell its feet sit at 57.4% / 85.8%.
+     Each way of leaving has three parts: take = turn and open the wings, loop = wingbeat while flying,
+     land = fold the wings and turn back to the side (ends in the sitting pose). */
+  flights() {
+    return this._fl || (this._fl = [
+    { name: 'flutter', take: [0, 4, 8, 12, 16, 19, 21, 23], loop: Array.from({ length: 24 }, (_, k) => 24 + k), land: Array.from({ length: 15 }, (_, k) => 52 + k) },
+    { name: 'stretch', take: [67, 72, 77, 82, 86, 89, 91, 93, 95], loop: Array.from({ length: 28 }, (_, k) => 96 + k), land: Array.from({ length: 14 }, (_, k) => 124 + k) },
+    ]);
+  }
+
+  // Sitting still: just looking around in place.
+  perchStep(b, tm) {
+    if (b.feed) { this.feedStep(b, tm); return; }
+    this.setFrame(b, this.idleFrame(b, tm));
+  }
+
+  sizeBird(b) {
+    if (!b.S) return;
+    b.w = b.h = b.S * (b.act ? 1.6 : 1);
+    b.el.style.width = b.el.style.height = b.w + 'px';
+  }
+
+  useFlight(b, v) {
+    b.act = this.flights()[v];
+    b.el.classList.add('var');
+    b.f = -1;
+    this.sizeBird(b);
+  }
+
+  setVar(b, i) {
+    if (b.f === -2 - i) return;
+    b.f = -2 - i;
+    b.el.style.backgroundPosition = ((i % 12) * 100 / 11).toFixed(3) + '% ' + (Math.floor(i / 12) * 100 / 11).toFixed(3) + '%';
+  }
+
+  endVar(b) {
+    if (!b.act) return;
+    b.act = null;
+    b.el.classList.remove('var');
+    b.f = -1;
+    this.sizeBird(b);
+    this.setFrame(b, 0);
+    this.place(b);
+  }
+
+  place(b) {
+    const s = b.sc || 1;
+    const ax = b.act ? 0.57375 : 0.638, ay = b.act ? 0.858 : 0.773;
+    b.el.style.transform = 'translate3d(' + (b.x - ax * b.w).toFixed(1) + 'px,' + (b.y - ay * b.h).toFixed(1) + 'px,0) scale(' + (b.dir * s).toFixed(3) + ',' + s.toFixed(3) + ')' + (b.rot ? ' rotate(' + b.rot.toFixed(1) + 'deg)' : '');
+  }
+
+  // Birds near the pointer take off, each in a slightly different direction.
+  poke(cx, cy) {
+    const E = this._el || {};
+    const all = this.allBirds();
+    if (this.rm || !all.length) return;
+    const now = performance.now(), rects = new Map();
+    all.forEach((b) => {
+      if (b.mode !== 'perch' || !b.host) return;
+      if (!rects.has(b.host)) rects.set(b.host, b.host.getBoundingClientRect());
+      const hr = rects.get(b.host), mx = cx - hr.left, my = cy - hr.top, R = b.feed ? Math.max(44, b.w * 0.6) : Math.max(90, b.w * 1.3);
+      const dx = b.x - mx, dy = (b.y - b.h * 0.3) - my, d = Math.hypot(dx, dy);
+      if (d > R) return;
+      if (b.feed) this.dropFood(b);
+      b.pick = b.pick == null ? (Math.random() < 0.5 ? 0 : 1) : 1 - b.pick; // alternate between the two ways of leaving
+      this.useFlight(b, b.pick);
+      b.vx = (dx < 0 ? -1 : 1) * (0.4 + Math.random() * 0.8) + (Math.random() - 0.5) * 0.6;
+      b.vy = -0.25; // a little hop straight away
+      b.dir = b.vx < 0 ? -1 : 1;
+      b.t0 = now + Math.random() * 120; // tiny stagger so they don't leave in sync
+      b.mode = 'fly';
+    });
+  }
+
+  /* ---------- One animation loop for cursor, preview, birds and shapes ---------- */
+  frame(tm) {
+    const E = this._el || {};
+    const dt = Math.min(3, Math.max(0.2, (tm - (this.lt || tm - 16.7)) / 16.667));
+    this.lt = tm;
+    const flock = this.rm ? [] : this.allBirds(), rects = new Map();
+    for (const b of flock) if (b.host && !rects.has(b.host)) rects.set(b.host, b.host.getBoundingClientRect());
+    const pw = E.prev ? E.prev.offsetWidth : 0, ph = E.prev ? E.prev.offsetHeight : 0;
+    const m = this.mouse, c = this.cur;
+    if (E.cur) {
+      const k = this.rm ? 1 : Math.min(1, 0.32 * dt);
+      c.x += (m.x - c.x) * k; c.y += (m.y - c.y) * k;
+      c.s += (c.ts - c.s) * (this.rm ? 1 : Math.min(1, 0.18 * dt));
+      E.cur.style.transform = 'translate3d(' + c.x.toFixed(1) + 'px,' + c.y.toFixed(1) + 'px,0) scale(' + c.s.toFixed(3) + ')';
+    }
+    if (E.prev) {
+      const on = !!(this.state && this.state.hover);
+      const k = this.rm || !on ? 1 : Math.min(1, 0.16 * dt);
+      this.pv.x += (m.x - this.pv.x) * k; this.pv.y += (m.y - this.pv.y) * k;
+      let x = this.pv.x + 28, y = this.pv.y + 28;
+      if (x + pw > window.innerWidth - 8) x = this.pv.x - pw - 28;
+      if (y + ph > window.innerHeight - 8) y = this.pv.y - ph - 28;
+      E.prev.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px,0)';
+    }
+    for (const b of flock) if (b.mode === 'perch') this.perchStep(b, tm);
+    {
+      const FPS = 1000 / 24;
+      for (const b of flock) {
+        const hr = rects.get(b.host); if (!hr) continue;
+        const W = hr.width;
+        if (b.mode === 'fly') {
+          // Flutter or stretch: turn to the front and open the wings, then the wingbeat on loop.
+          // Seen from the front, the bird grows as it flies up past the viewer, then fades out.
+          const V = b.act, el = Math.max(0, tm - b.t0), TS = 1000 / 32, T = V.take.length, TT = T * TS;
+          this.setVar(b, el < TT ? V.take[Math.floor(el / TS)] : V.loop[Math.floor((el - TT) / FPS) % V.loop.length]);
+          const mv = el - (T - 6) * TS; // lift off while the wings are still opening
+          if (mv > 0) { b.vy -= 0.1 * dt; b.x += b.vx * 1.4 * dt; b.y += b.vy * dt; }
+          b.sc = 1 + Math.max(0, mv - 120) / 1900;
+          const op = Math.max(0, Math.min(1, (1.75 - b.sc) / 0.35));
+          b.el.style.opacity = op.toFixed(2);
+          if (op <= 0 || b.y < -hr.top - 80 || b.x < -160 || b.x > W + 160) {
+            b.mode = 'away'; b.wait = tm + 2800 + Math.random() * 2600; b.el.style.opacity = '0';
+          }
+          this.place(b);
+        } else if (b.mode === 'away' && tm > b.wait) {
+          // Fly back in from above and to the side, wings beating, shrinking to normal size.
+          // Footer birds only come (back) when there is a seed for them, and land right next to it.
+          if (b.feed && !this.claimSeed(b, Math.random() * W)) { b.mode = 'off'; continue; }
+          const side = b.feed ? (b.food.x < W / 2 ? -1 : 1) * (Math.random() < 0.8 ? 1 : -1) : Math.random() < 0.5 ? -1 : 1;
+          b.dir = side > 0 ? -1 : 1;
+          if (b.feed) { b.px = Math.max(12, Math.min(W - 12, b.food.x - b.dir * 0.3 * b.S)); b.py = this.groundY(); }
+          b.sx = b.px + side * (220 + Math.random() * 200); b.sy = b.py - 220 - Math.random() * 120;
+          b.cx = (b.sx + b.px) / 2; b.cy = Math.min(b.sy, b.py) - 30 + Math.random() * 40;
+          b.t0 = tm; b.dur = 1700 + Math.random() * 600;
+          b.mode = 'ret';
+        } else if (b.mode === 'ret') {
+          const u = Math.min(1, (tm - b.t0) / b.dur), e = 1 - Math.pow(1 - u, 3), q = 1 - e;
+          b.x = q * q * b.sx + 2 * q * e * b.cx + e * e * b.px;
+          b.y = q * q * b.sy + 2 * q * e * b.cy + e * e * b.py;
+          b.sc = 1.35 - 0.35 * e;
+          b.el.style.opacity = Math.min(1, u / 0.2).toFixed(2);
+          this.setVar(b, b.act.loop[Math.floor((tm - b.t0) / FPS) % b.act.loop.length]);
+          if (u >= 1) { b.mode = 'land'; b.t0 = tm; b.x = b.px; b.y = b.py; b.sc = 1; }
+          this.place(b);
+        } else if (b.mode === 'land') {
+          // Landing = the end of the same clip: wings fold and the bird turns back to the side.
+          const fi = Math.floor((tm - b.t0) / (1000 / 20));
+          if (fi < b.act.land.length) this.setVar(b, b.act.land[fi]);
+          else { this.endVar(b); b.mode = 'perch'; b.ph = -tm; }
+          this.place(b);
+        }
+      }
+    }
+    if (this.pans) this.stepPanels(dt);
+    if (this.seeds) this.stepSeeds(dt, tm);
+  }
+
+  /* ---------- Project categories: the hovered one grows on a wobbly spring (jelly), the others give way ---------- */
+  setupPanels() {
+    const E = this._el || {};
+    if (!E.hs) return;
+    const els = Array.from(E.hs.querySelectorAll('.pan'));
+    this.pans = els.map((el) => ({ el, cat: el.querySelector('.cat'), g: 1, v: 0, t: 1 }));
+    const open = (i) => this.pans.forEach((p, k) => { p.t = i < 0 ? 1 : k === i ? 1.8 : 0.8; p.el.classList.toggle('open', k === i); });
+    els.forEach((el, i) => {
+      el.addEventListener('pointerenter', () => open(i));
+      el.addEventListener('focusin', () => open(i));
+    });
+    // when a panel is scrolled to its end, the same wheel motion carries on down (or up) the page
+    const pageScroller = () => {
+      for (let n = E.hs.parentElement; n; n = n.parentElement) {
+        const oy = getComputedStyle(n).overflowY;
+        if ((oy === 'auto' || oy === 'scroll') && n.scrollHeight > n.clientHeight + 1) return n;
+      }
+      return document.scrollingElement || document.documentElement;
+    };
+    els.forEach((el) => {
+      el.addEventListener('wheel', (e) => {
+        if (e.ctrlKey || Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
+        const dy = e.deltaY * (e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? el.clientHeight : 1);
+        const atEnd = el.scrollTop + el.clientHeight >= el.scrollHeight - 2;
+        const atTop = el.scrollTop <= 1;
+        if (!((dy > 0 && atEnd) || (dy < 0 && atTop))) return;
+        const sc = pageScroller();
+        const room = dy > 0 ? sc.scrollHeight - sc.clientHeight - sc.scrollTop : sc.scrollTop;
+        if (room > 1) { e.preventDefault(); sc.scrollBy(0, dy); }
+      }, { passive: false });
+    });
+    E.hs.addEventListener('pointerleave', () => open(-1));
+    E.hs.addEventListener('focusout', (e) => { if (!E.hs.contains(e.relatedTarget)) open(-1); });
+  }
+
+  stepPanels(dt) {
+    const h = Math.min(0.05, dt / 60); // seconds
+    for (const p of this.pans) {
+      if (this.rm) { p.g = p.t; p.v = 0; }
+      else {
+        // under-damped spring: overshoots and settles with a soft wobble
+        for (let k = 0; k < 4; k++) { const a = 200 * (p.t - p.g) - 21 * p.v; p.v += a * h / 4; p.g += p.v * h / 4; }
+        if (Math.abs(p.t - p.g) < 0.0005 && Math.abs(p.v) < 0.0005) { p.g = p.t; p.v = 0; }
+      }
+      p.el.style.flexGrow = Math.max(0.3, p.g).toFixed(4);
+      if (p.cat) {
+        const sk = Math.max(-4, Math.min(4, -p.v * 0.7)), sx = 1 + Math.max(-0.03, Math.min(0.03, p.v * 0.005));
+        p.cat.style.transform = Math.abs(p.v) < 0.001 ? '' : 'skewX(' + sk.toFixed(2) + 'deg) scaleX(' + sx.toFixed(3) + ')';
+      }
+    }
+  }
+
+  /* ---------- Count-up of the project numbers when the list scrolls into view ---------- */
+  setupCount() {
+    const go = () => {
+      if (this.counted) return;
+      this.counted = true; clearTimeout(this.ct);
+      if (this.rm) { this.setState({ countP: 1 }); return; }
+      const t0 = performance.now();
+      const tick = (tm) => {
+        const p = Math.min(1, (tm - t0) / 1100);
+        this.setState({ countP: p });
+        if (p < 1) this.craf = requestAnimationFrame(tick);
+      };
+      this.craf = requestAnimationFrame(tick);
+    };
+    const E = this._el || {};
+    if (window.IntersectionObserver && E.work) {
+      this.io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { go(); this.io.disconnect(); } }, { threshold: 0.08 });
+      this.io.observe(E.work);
+      this.ct = setTimeout(go, 6000);
+    } else go();
+  }
+
+  /* ---------- Footer: scatter seeds, and birds fly in to eat them ----------
+     Click or tap to throw a handful of seeds; they fall and settle on the ground line.
+     For every few seeds a bird flies in (same flight as the hero birds), lands next to a seed,
+     pecks it up and hops to the next one. With nothing left to eat, it waits a little and flies off.
+     These birds are braver than the ones up top: only a pointer right on top of them scares them. */
+  setupFeed() {
+    const E = this._el || {};
+    if (!E.feed || !E.seed) return;
+    this.seeds = [];
+    const size = () => {
+      const r = E.feed.getBoundingClientRect(), dpr = Math.min(2, window.devicePixelRatio || 1);
+      const w = Math.max(1, Math.round(r.width)), h = Math.max(1, Math.round(r.height));
+      if (w === this.fw && h === this.fh) return;
+      E.seed.width = w * dpr; E.seed.height = h * dpr; E.seed.getContext('2d').setTransform(dpr, 0, 0, dpr, 0, 0);
+      this.fw = w; this.fh = h;
+      this.seeds.forEach((sd) => { if (sd.rest) sd.y = this.groundY() - sd.r; });
+      this.layoutFeed(); this.drawSeeds();
+    };
+    size();
+    if (window.ResizeObserver) { this.sro = new ResizeObserver(size); this.sro.observe(E.feed); }
+    E.seed.addEventListener('pointerdown', (e) => {
+      const r = E.seed.getBoundingClientRect();
+      this.scatter(e.clientX - r.left, e.clientY - r.top);
+    });
+  }
+
+  groundY() { return (this.fh || 300) - 1; }
+
+  layoutFeed() {
+    const E = this._el || {};
+    if (!E.feedBirds || !E.feed) return;
+    const S = this.birdS || 64, old = this.birdsF || [];
+    this.birdsF = Array.from(E.feedBirds.querySelectorAll('.bird')).map((el, i) => {
+      const b = old[i] && old[i].el === el ? old[i] : { mode: 'off', feed: true, dir: 1, vx: 0, vy: 0, sc: 1, f: -1, ph: Math.random() * 8000, fps: 10 + Math.random() * 4, px: 0, py: 0, x: -200, y: 0 };
+      Object.assign(b, { el, host: E.feed, S }); this.sizeBird(b);
+      if (b.mode === 'perch') { b.py = b.y = this.groundY(); this.place(b); }
+      return b;
+    });
+  }
+
+  scatter(x, y) {
+    const n = 5 + Math.floor(Math.random() * 4), g = this.groundY();
+    y = Math.min(y, g - 4);
+    for (let i = 0; i < n; i++) {
+      this.seeds.push({ x: x + (Math.random() - 0.5) * 10, y: y + (Math.random() - 0.5) * 8, vx: (Math.random() - 0.5) * 3.2, vy: -1.2 - Math.random() * 1.6,
+        r: 1.8 + Math.random() * 1.4, rot: Math.random() * 3.14, yel: Math.random() < 0.35, rest: false, by: null, gone: false, bounced: 0 });
+    }
+    if (this.seeds.length > 90) this.seeds.splice(0, this.seeds.length - 90);
+    if (this.rm) this.seeds.forEach((sd) => { sd.rest = true; sd.y = g - sd.r; });
+    this.drawSeeds();
+  }
+
+  stepSeeds(dt, tm) {
+    const g = this.groundY(), W = this.fw || 0;
+    let moving = false;
+    for (const sd of this.seeds) {
+      if (sd.rest || sd.gone) continue;
+      moving = true;
+      sd.vy += 0.32 * dt; sd.x += sd.vx * dt; sd.y += sd.vy * dt; sd.rot += sd.vx * 0.08 * dt;
+      if (sd.x < 4 || sd.x > W - 4) { sd.vx *= -0.5; sd.x = Math.max(4, Math.min(W - 4, sd.x)); }
+      if (sd.y >= g - sd.r) {
+        sd.y = g - sd.r;
+        if (sd.bounced < 2 && sd.vy > 1.2) { sd.vy *= -0.32; sd.vx *= 0.6; sd.bounced++; }
+        else { sd.vy = 0; sd.vx *= 0.7; if (Math.abs(sd.vx) < 0.05) sd.rest = true; }
+      }
+    }
+    if (this.seeds.some((sd) => sd.gone)) { this.seeds = this.seeds.filter((sd) => !sd.gone); this._seedsDirty = true; }
+    if (moving || this._seedsDirty) { this.drawSeeds(); this._seedsDirty = false; }
+    // Send birds: roughly one for every three uneaten seeds, up to four at a time.
+    if (this.rm || !this.birdsF) return;
+    const free = this.seeds.filter((sd) => sd.rest && !sd.by).length;
+    const busy = this.birdsF.filter((b) => b.mode !== 'off').length;
+    const want = Math.min(this.birdsF.length, Math.ceil(free / 3) + this.birdsF.filter((b) => b.food).length);
+    if (free && busy < want && (!this.nextSend || tm > this.nextSend)) {
+      const b = this.birdsF.find((bb) => bb.mode === 'off');
+      if (b) {
+        this.useFlight(b, Math.random() < 0.5 ? 0 : 1);
+        b.mode = 'away'; b.wait = tm + 150 + Math.random() * 500; b.el.style.opacity = '0';
+        b.rot = 0; b.peck = null; b.hop = null; b.food = null; b.idle0 = 0;
+        this.nextSend = tm + 450 + Math.random() * 500;
+      }
+    }
+  }
+
+  // Claim the uneaten seed closest to x (resting, not taken by another bird).
+  claimSeed(b, x, maxD) {
+    let best = null, bd = Infinity;
+    for (const sd of this.seeds || []) {
+      if (!sd.rest || sd.by || sd.gone) continue;
+      const d = Math.abs(sd.x - x);
+      if (d < bd && (maxD == null || d <= maxD)) { bd = d; best = sd; }
+    }
+    if (!best) return null;
+    best.by = b; b.food = best;
+    return best;
+  }
+
+  dropFood(b) {
+    if (b.food) b.food.by = null;
+    b.food = null; b.peck = null; b.hop = null; b.rot = 0;
+  }
+
+  // A footer bird on the ground: peck the seed in front of it, hop to the next, or leave when done.
+  feedStep(b, tm) {
+    if (b.hop) {
+      const u = Math.min(1, (tm - b.hop.t0) / b.hop.d), e = u < 0.5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2;
+      b.x = b.hop.x0 + (b.px - b.hop.x0) * e;
+      b.y = b.py - Math.sin(Math.PI * u) * Math.min(0.22 * b.S, 6 + Math.abs(b.px - b.hop.x0) * 0.12);
+      this.setFrame(b, 0);
+      if (u >= 1) { b.hop = null; b.x = b.px; b.y = b.py; }
+      this.place(b);
+      return;
+    }
+    if (b.food && !b.peck) b.peck = { t0: tm, n: 2 + Math.floor(Math.random() * 2) };
+    if (b.peck) {
+      const k = (tm - b.peck.t0) / 210, n = Math.floor(k);
+      if (n >= b.peck.n) {
+        if (b.food) b.food.gone = true;
+        b.food = null; b.peck = null; b.rot = 0; b.idle0 = tm;
+        this.nextSeed(b, tm);
+      } else {
+        b.rot = 30 * Math.pow(Math.sin(Math.PI * (k - n)), 0.7);
+        if (n === b.peck.n - 1 && k - n > 0.5 && b.food) b.food.gone = true; // the seed disappears on the last peck
+      }
+      this.setFrame(b, 0);
+      this.place(b);
+      return;
+    }
+    // Nothing in front of it: look for another seed, otherwise look around for a bit and fly off.
+    if (!b.idle0) b.idle0 = tm;
+    if (tm - (b.lastLook || 0) > 700) { b.lastLook = tm; this.nextSeed(b, tm); if (b.hop || b.food) return; }
+    if (tm - b.idle0 > 5000 + (b.ph % 4000)) {
+      b.pick = b.pick == null ? (Math.random() < 0.5 ? 0 : 1) : 1 - b.pick;
+      this.useFlight(b, b.pick);
+      b.vx = (Math.random() < 0.5 ? -1 : 1) * (0.5 + Math.random() * 0.6);
+      b.vy = -0.25; b.dir = b.vx < 0 ? -1 : 1; b.t0 = tm; b.mode = 'fly';
+      return;
+    }
+    this.setFrame(b, this.idleFrame(b, tm));
+    this.place(b);
+  }
+
+  nextSeed(b, tm) {
+    const sd = this.claimSeed(b, b.x + b.dir * 0.3 * b.S, 300);
+    if (!sd) return;
+    b.dir = sd.x >= b.x ? 1 : -1;
+    b.px = Math.max(12, Math.min((this.fw || 0) - 12, sd.x - b.dir * 0.3 * b.S));
+    b.py = this.groundY();
+    b.idle0 = tm;
+    const dist = Math.abs(b.px - b.x);
+    if (dist < 3) { b.x = b.px; return; }
+    b.hop = { x0: b.x, t0: tm, d: 180 + Math.min(500, dist * 2.2) };
+  }
+
+  sweepSeeds() {
+    (this.birdsF || []).forEach((b) => { if (b.food) this.dropFood(b); });
+    this.seeds = [];
+    this.drawSeeds();
+  }
+
+  drawSeeds() {
+    const E = this._el || {};
+    if (!E.seed || !this.fw) return;
+    const g = E.seed.getContext('2d'), acc = this.props.accent || '#F8D92E';
+    g.clearRect(0, 0, this.fw, this.fh);
+    g.lineWidth = 1;
+    for (const sd of this.seeds || []) {
+      if (sd.gone) continue;
+      g.save(); g.translate(sd.x, sd.y); g.rotate(sd.rot);
+      g.beginPath(); g.ellipse(0, 0, sd.r * 1.5, sd.r, 0, 0, Math.PI * 2);
+      g.fillStyle = sd.yel ? acc : '#F4F4F2'; g.fill();
+      g.strokeStyle = '#1E1E1E'; g.stroke();
+      g.restore();
+    }
+  }
+}
+</script>
+<script>dcMount(document.getElementById('dc-root'), Component, {"accent": "#F8D92E", "birds": 5, "customCursor": true});</script>
+</body>
+</html>
