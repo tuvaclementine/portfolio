@@ -11,6 +11,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Caveat:wght@500..700&amp;family=IBM+Plex+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
 <style>
+@media (max-width:760px){header.hdr{z-index:60 !important} .card .ct,.card .cs,.mp-tx,.bw-t .lbl{opacity:1 !important;transform:none !important}}
+.mn-t{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px} .mn-b{display:none} @media (max-width:760px){header.hdr>div{flex-wrap:nowrap !important;position:relative} .mn-b{display:inline-flex;flex-direction:column;justify-content:center;gap:6px;width:44px;height:44px;margin-right:-10px;padding:0 10px;cursor:pointer} .mn-b i{display:block;height:1.5px;background:#1E1E1E;transition:transform .3s cubic-bezier(.2,.7,.1,1),opacity .2s} .mn-t:checked+.mn-b i:nth-child(1){transform:translateY(3.75px) rotate(45deg)} .mn-t:checked+.mn-b i:nth-child(2){transform:translateY(-3.75px) rotate(-45deg)} .mn-t:focus-visible+.mn-b{outline:2px solid #1E1E1E;outline-offset:2px} header.hdr nav{display:none !important;position:absolute;left:0;right:0;top:100%;background:#F4F4F2;border-bottom:1px solid #1E1E1E;padding:8px var(--m) 20px;flex-direction:column !important;gap:0 !important} header.hdr nav a{font-size:clamp(28px,8vw,40px) !important;letter-spacing:-.03em !important;text-transform:none !important;font-weight:400;padding:10px 0 !important} .mn-t:checked~nav{display:flex !important}}
+.ft{background:#BB2649;color:#F4F4F2} .ft ::selection{background:#F4F4F2;color:#BB2649} .ft .lbl,.ft a{color:inherit} .ft-mail{display:block;margin-top:clamp(28px,4vw,64px);font-size:clamp(34px,7.4vw,128px);font-weight:400;line-height:.95;letter-spacing:-.05em;color:#F4F4F2;overflow-wrap:anywhere;text-decoration:none} .ft-act{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(28px,3.4vw,52px)} .ft-b{appearance:none;font:inherit;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:1px solid #F4F4F2;border-radius:999px;background:none;color:#F4F4F2;cursor:pointer;text-decoration:none;transition:background .2s,color .2s} .ft-b:hover,.ft-b:focus-visible{background:#F4F4F2;color:#BB2649} .ft-line{border-top:1px solid rgba(244,244,242,.45)} .ft .tool{color:#F4F4F2;border-color:#F4F4F2} .ft .tool:hover{background:#F4F4F2;color:#BB2649}
+.skg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:16px;row-gap:clamp(48px,5vw,80px)} .sk{padding-top:14px;border-top:1px solid #1E1E1E;display:flex;flex-direction:column;gap:14px}  .skn{color:#BB2649;font-size:clamp(56px,6vw,96px);font-weight:200;line-height:.85;letter-spacing:-.06em} .skt{margin:8px 0 0;font-size:clamp(22px,2vw,30px);font-weight:500;line-height:1.1;letter-spacing:-.03em} .skp{font-size:clamp(17px,1.35vw,20px);line-height:1.5;max-width:34ch} .skl{opacity:.6} @media (max-width:900px){.skg{grid-template-columns:repeat(2,minmax(0,1fr))}} @media (max-width:560px){.skg{grid-template-columns:1fr}}
+.bw-r{display:flex;gap:clamp(12px,1.4vw,20px);width:max-content;padding:0 var(--m);will-change:transform} .bw-t{display:block;flex:0 0 auto;color:#1E1E1E} .bw-t img{display:block;height:clamp(170px,19vw,300px);width:auto;background:#E4E4E0;-webkit-user-drag:none;transition:transform .6s cubic-bezier(.2,.7,.1,1)} .bw-t .lbl{display:block;margin-top:8px;opacity:0;transform:translateY(-4px);transition:opacity .3s,transform .3s} .bw-t{overflow:visible} .bw-t:hover img,.bw-t:focus-visible img{transform:translateY(-6px)} .bw-t:hover .lbl,.bw-t:focus-visible .lbl{opacity:1;transform:none} @media (hover:none){.bw-t .lbl{opacity:1;transform:none}} .bw-still .bw-r{width:auto;overflow-x:auto;scrollbar-width:none}
+header.hdr{transition:transform .4s cubic-bezier(.2,.7,.1,1)} header.hdr.hdr-off{transform:translateY(calc(-100% - 2px))} header.hdr:focus-within{transform:none} @media (prefers-reduced-motion:reduce){header.hdr{transition:none}}
 body{margin:0;-webkit-font-smoothing:antialiased} *{box-sizing:border-box} :root{--m:clamp(16px,2.2vw,32px)} p,h1,h2,h3,dl,dd,ul,figure{margin:0} ul{padding:0;list-style:none}
 a{color:#1E1E1E;text-decoration:none} a:hover{color:#1E1E1E} a:focus-visible{outline:2px solid currentColor;outline-offset:3px} .u:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 .hd{overflow:visible} .hd path{fill:none;stroke:currentColor;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
@@ -22,7 +28,7 @@ a{color:#1E1E1E;text-decoration:none} a:hover{color:#1E1E1E} a:focus-visible{out
 @media (max-width:760px){.g12>*{grid-column:1/-1 !important} .facts{grid-template-columns:repeat(2,minmax(0,1fr)) !important} .gal{grid-template-columns:minmax(0,1fr) !important}}
 .w{display:inline-block;overflow:hidden;vertical-align:top;padding:.14em .1em .24em;margin:-.14em -.1em -.24em} .w>span{display:inline-block;} .rvon .w>span{transform:translateY(140%);transition:transform 1.1s cubic-bezier(.16,.84,.3,1);transition-delay:calc(var(--i) * 40ms)} .rvon .in .w>span{transform:none} .rvon .fu{opacity:0;transform:translateY(32px);transition:opacity 1s ease,transform 1.2s cubic-bezier(.16,.84,.3,1)} .rvon .fu.in{opacity:1;transform:none} ::selection{background:#BB2649;color:#F4F4F2}@media (prefers-reduced-motion
 :reduce){.w>span,.fu{transform:none !important;opacity:1 !important}}
-.cvg{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(24px,3vw,48px);margin-top:clamp(20px,2.4vw,36px)} .cvh{color:#6B6B66;padding-bottom:10px;border-bottom:1px solid #1E1E1E} .cvl{list-style:none;margin:0;padding:0} .cvi{display:grid;grid-template-columns:7.2em 1fr;gap:12px;padding:14px 0;border-bottom:1px solid #CFCFCB;align-items:baseline} .cvi b{display:block;font-size:clamp(17px,1.3vw,20px);font-weight:500;line-height:1.25;letter-spacing:-.01em} .cvs{display:block;margin-top:3px;font-size:15px;line-height:1.4;color:#55554F} @media (max-width:760px){.cvg{grid-template-columns:1fr} .cvg>div+div{margin-top:32px}}
+.cvg{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(24px,3vw,48px);margin-top:clamp(20px,2.4vw,36px)} .cvh{color:#6B6B66;padding-bottom:4px} .cvl{list-style:none;margin:0;padding:0} .cvi{display:grid;grid-template-columns:7.2em 1fr;gap:12px;padding:12px 0;align-items:baseline} .cvi b{display:block;font-size:clamp(17px,1.3vw,20px);font-weight:500;line-height:1.25;letter-spacing:-.01em} .cvs{display:block;margin-top:3px;font-size:15px;line-height:1.4;color:#55554F} @media (max-width:760px){.cvg{grid-template-columns:1fr} .cvg>div+div{margin-top:32px}}
 .wv{cursor:default} .wv .wl{display:inline-block;transition:font-weight .25s ease} .wv .wl:hover{font-weight:700 !important} @media (prefers-reduced-motion:reduce){*{transition:none !important;animation:none !important}}
 .an{position:relative;display:inline-block} .hd.hy path{stroke-width:3.5} .hd.hyb path{stroke-width:6} .scr{position:absolute;left:0;bottom:-.08em;width:100%;height:.3em}
 .qt{grid-area:1/1;opacity:0;transform:translateY(10px);transition:opacity .35s,transform .5s cubic-bezier(.2,.7,.1,1);pointer-events:none;visibility:hidden} .qt.on{opacity:1;transform:none;pointer-events:auto;visibility:visible}
@@ -34,12 +40,13 @@ a{color:#1E1E1E;text-decoration:none} a:hover{color:#1E1E1E} a:focus-visible{out
 <div id="dc-root">
 
 <div id="top" style="background: #F4F4F2; color: #1E1E1E; font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; min-height: 100vh">
-<header style="position: sticky; top: 0; z-index: 40; background: #F4F4F2; border-bottom: 1px solid #1E1E1E">
+<header data-dc-ref="hdrRef" class="hdr" style="position: sticky; top: 0; z-index: 40; background: #F4F4F2; border-bottom: 1px solid #1E1E1E">
 <div style="padding: 0 var(--m); min-height: 52px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 24px">
 <a href="index.html" class="lbl" style="font-size: 15px"><strong style="font-weight: 800">Tuva Eide</strong></a>
+<input type="checkbox" id="mn" class="mn-t" aria-label="Open the menu"><label for="mn" class="mn-b" aria-hidden="true"><i></i><i></i></label>
 <nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 0 24px">
 <a href="index.html#work" class="lbl u" style="padding: 14px 0">Work</a>
-<a href="index.html#skills" class="lbl u" style="padding: 14px 0">Skills</a>
+<a href="#skills" class="lbl u" style="padding: 14px 0">Skills</a>
 <a href="about.html" class="lbl u" aria-current="page" style="padding: 14px 0; font-weight: 800">About</a>
 <a href="mailto:tuvacfeide@gmail.com" class="lbl u" style="padding: 14px 0">Contact</a>
 </nav>
@@ -61,7 +68,7 @@ a{color:#1E1E1E;text-decoration:none} a:hover{color:#1E1E1E} a:focus-visible{out
 </div>
 </div>
 <div data-fu="" class="fu" style="grid-column: 5 / -1; margin-top: clamp(48px, 6vw, 96px); padding-top: 14px; border-top: 1px solid #1E1E1E"><div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px"><p class="lbl" style="font-weight: 800">CV</p><a href="Tuva-Eide-CV.pdf" target="_blank" rel="noopener" class="lbl u">Download full CV ↓</a></div><div class="cvg"><div><p class="lbl cvh">Education</p><ol class="cvl"><li class="cvi"><span class="lbl">2023–2028</span><span><b>MSc Industrial Design</b><span class="cvs">NTNU, Trondheim · Product design</span></span></li><li class="cvi"><span class="lbl">Aug–Dec 2026</span><span><b>Exchange semester</b><span class="cvs">ELISAVA, Barcelona · Industrial Design Engineering</span></span></li><li class="cvi"><span class="lbl">2021–2024</span><span><b>BSc Economics and Business Administration</b><span class="cvs">NHH, Bergen</span></span></li></ol></div><div><p class="lbl cvh">Experience</p><ol class="cvl"><li class="cvi"><span class="lbl">From 2028</span><span><b>Consultant, full-time</b><span class="cvs">Bekk Consulting, Oslo</span></span></li><li class="cvi"><span class="lbl">Jun–Jul 2026</span><span><b>Summer intern, design</b><span class="cvs">Bekk Consulting · Check-in flow for Møller Mobility Group</span></span></li><li class="cvi"><span class="lbl">Jun–Aug 2025</span><span><b>Summer intern</b><span class="cvs">Eidra Consulting · Market analysis of industrial design in Norway</span></span></li><li class="cvi"><span class="lbl">2024–now</span><span><b>Design consultant and project manager</b><span class="cvs">Junior Consulting, Norway’s largest student consultancy</span></span></li><li class="cvi"><span class="lbl">2023–2025</span><span><b>Head of Marketing</b><span class="cvs">Teknologiporten NTNU · Led a team of seven</span></span></li></ol></div></div></div>
-<div style="grid-column: 5 / -1; margin-top: clamp(48px, 6vw, 96px); padding-top: 14px; border-top: 1px solid #1E1E1E">
+<div style="grid-column: 5 / -1; margin-top: clamp(48px, 6vw, 96px); padding-top: 14px">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px"><p class="lbl" style="font-weight: 800">What colleagues say</p><div role="group" aria-label="Choose a quote" style="display: flex; gap: 8px"><button type="button" class="qb {{qCls_q0}}" aria-pressed="{{qPr_q0}}" data-dc-on="click:qGo_q0 mouseenter:qGo_q0"><img src="e645a19ec715d70e9303e37c05212f43.png" alt="Quote from Bekk" style="display: block; height: 26px; width: auto"></button><button type="button" class="qb {{qCls_q1}}" aria-pressed="{{qPr_q1}}" data-dc-on="click:qGo_q1 mouseenter:qGo_q1"><img src="fa015627157246a890c3632de3a11648.png" alt="Quote from Eidra" style="display: block; height: 22px; width: auto"></button></div></div>
 <div data-fu="" class="fu" style="margin-top: clamp(24px, 3vw, 40px); display: grid; max-width: 900px"><figure class="qt {{qCls_q0}}" style="display: flex; flex-direction: column; justify-content: space-between; gap: 28px">
 <blockquote style="font-size: clamp(22px, 2.1vw, 34px); font-weight: 300; line-height: 1.18; letter-spacing: -0.025em"><span aria-hidden="true" style="display: block; font-family: 'Caveat', cursive; font-size: 3.4em; font-weight: 700; line-height: 0.55; margin-bottom: 6px; color: {{accent}}">“</span>She took responsibility for driving the process from idea to finished product. We have come to know Tuva as a friendly colleague and a <strong style="font-weight: 700">highly skilled consultant</strong>.</blockquote>
@@ -79,17 +86,24 @@ a{color:#1E1E1E;text-decoration:none} a:hover{color:#1E1E1E} a:focus-visible{out
 </div>
 </div>
 </section>
-<section aria-label="Next" style="padding: 0 var(--m) clamp(72px, 9vw, 140px)">
-<div class="g12" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 16px; row-gap: 24px; padding-top: 14px; border-top: 1px solid #1E1E1E">
-<p class="lbl" style="grid-column: 1 / -1; font-weight: 800">Say hi</p>
-<div style="grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px 40px"><a href="mailto:tuvacfeide@gmail.com" class="u" style="font-size: clamp(30px, 4.4vw, 72px); font-weight: 400; line-height: 0.95; letter-spacing: -0.05em; overflow-wrap: anywhere">tuvacfeide@gmail.com</a><a href="index.html#work" class="lbl u" style="font-weight: 800; padding: 12px 0">See my work →</a></div>
-</div>
+<section id="skills" aria-labelledby="skills-title" style="position: relative; margin: 0 var(--m); padding-top: 14px; border-top: 1px solid #1E1E1E; scroll-margin-top: 52px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px"><h2 id="skills-title" class="lbl" style="font-weight: 800">SKILLS</h2><p class="lbl"><br></p></div>
+<h3 data-rv="" class="rv" style="margin-top: clamp(28px, 4vw, 64px); max-width: 20ch; font-size: clamp(44px, 6.6vw, 112px); font-weight: 400; line-height: 0.95; letter-spacing: -0.055em"><span class="w"><span style="--i: 0">Four</span></span> <span class="w"><span style="--i: 1">keys</span></span> <span class="w"><span style="--i: 2">to</span></span> <span class="w"><span style="--i: 3">how</span></span> <span class="w"><span style="--i: 4">I</span></span> <span class="w"><span style="--i: 5">work</span></span></h3>
+<ol class="skg" style="margin: clamp(48px, 6vw, 96px) 0 0; padding: 0; list-style: none"><li data-fu="" class="fu sk" style="transition-delay: 0ms"><span class="skn">01</span><h4 class="skt">Talk to people first</h4><p class="skp">Interviews and workshops come before any sketch. I gather what I learn in Miro.</p><p class="lbl skl">Interviews · Workshops · Miro</p></li><li data-fu="" class="fu sk" style="transition-delay: 90ms"><span class="skn">02</span><h4 class="skt">Sketch, then test fast</h4><p class="skp">Rough sketches on paper, then flows and screens in Figma and Claude Design, tested early.</p><p class="lbl skl">Sketching · Figma · Claude Design</p></li><li data-fu="" class="fu sk" style="transition-delay: 180ms"><span class="skn">03</span><h4 class="skt">Build it for real</h4><p class="skp">Websites in Framer. Physical ideas modelled in Fusion 360, rendered in KeyShot and built as real prototypes.</p><p class="lbl skl">Framer · Fusion 360 · KeyShot</p></li><li data-fu="" class="fu sk" style="transition-delay: 270ms"><span class="skn">04</span><h4 class="skt">Keep the business case in view</h4><p class="skp">A bachelor’s in economics and business administration from NHH. Market analysis, business cases and investor pitches.</p><p class="lbl skl">Market analysis · Business cases · Pitches</p></li></ol>
 </section>
+<section id="behind" data-dc-ref="bwRef" aria-labelledby="bw-title" style="margin-top: clamp(72px, 9vw, 150px); margin-bottom: clamp(72px, 9vw, 140px); padding-top: 14px; overflow: hidden">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; padding: 0 var(--m)"><h2 id="bw-title" class="lbl" style="font-weight: 800"><br></h2><p class="lbl"><br></p></div>
+<div style="margin-top: clamp(32px, 4vw, 64px); display: flex; flex-direction: column; gap: clamp(16px, 2vw, 28px)"><div class="bw-r" data-dc-ref="bwA"><a href="gotta-catch-em-all.html" class="bw-t"><img src="dff16391b285773aad5898a395d28f9a.jpg" alt="First sketches of mechanisms and controls" loading="lazy" draggable="false"><span class="lbl">Gotta Catch ’Em All</span></a><a href="magisk-krets.html" class="bw-t"><img src="0a22696b6cab5dd50a67d274e2f02c08.jpg" alt="Carrying painted concept boards through Trondheim" loading="lazy" draggable="false"><span class="lbl">Magisk krets</span></a><a href="politiet.html" class="bw-t"><img src="0f0a2b0f2f5a310b9a4e189b61f8cf6a.jpg" alt="Journey map comparing today’s practice with the new solution" loading="lazy" draggable="false"><span class="lbl">Politiet</span></a><a href="gaming-controller.html" class="bw-t"><img src="10623db8e2a040a52f66fa6feabac68f.jpg" alt="First 3D print of the controller in the hand" loading="lazy" draggable="false"><span class="lbl">Gaming controller</span></a><a href="bekk-moller.html" class="bw-t"><img src="eefedd52094a17196afbcc09021fe200.jpg" alt="The team at a retro around a Miro board" loading="lazy" draggable="false"><span class="lbl">Bekk × Møller</span></a><a href="gotta-catch-em-all.html" class="bw-t"><img src="711ec14ff32f71e8cedca9355550a3cd.jpg" alt="Attack buttons printed in clear PLA" loading="lazy" draggable="false"><span class="lbl">Gotta Catch ’Em All</span></a><a href="magisk-krets.html" class="bw-t"><img src="b5df8a3204c10d87e034a2726f8babd2.jpg" alt="Electronics inside the exhibit" loading="lazy" draggable="false"><span class="lbl">Magisk krets</span></a></div><div class="bw-r" data-dc-ref="bwB"><a href="gaming-controller.html" class="bw-t"><img src="26dadcea2d36213986c948d9dd760c71.jpg" alt="Colour sketch of the controller" loading="lazy" draggable="false"><span class="lbl">Gaming controller</span></a><a href="gotta-catch-em-all.html" class="bw-t"><img src="8951a2f260e056a0bc9ec09ab5b0fc75.jpg" alt="Fitting the control panel of the arcade game" loading="lazy" draggable="false"><span class="lbl">Gotta Catch ’Em All</span></a><a href="relevio.html" class="bw-t"><img src="acf5acdffc1dcf5b78ff946d9e5ed343.jpg" alt="Relevio’s new website" loading="lazy" draggable="false"><span class="lbl">Relevio</span></a><a href="politiet.html" class="bw-t"><img src="7a70e4437e77fbc32b316c123d0661f0.jpg" alt="Brochure page about the SMS sent at the border" loading="lazy" draggable="false"><span class="lbl">Politiet</span></a><a href="gotta-catch-em-all.html" class="bw-t"><img src="d1e1169b83b22890b33b6044020a1adc.jpg" alt="The wooden frame of the arcade cabinet" loading="lazy" draggable="false"><span class="lbl">Gotta Catch ’Em All</span></a><a href="gaming-controller.html" class="bw-t"><img src="9486f0f9db7b0b07c0a7c7be0e0830a0.jpg" alt="Testing the printed controller with buttons in the hand" loading="lazy" draggable="false"><span class="lbl">Gaming controller</span></a><a href="bekk-moller.html" class="bw-t"><img src="e90ccccc63884f0319cc3fb2be36e462.jpg" alt="Self-service key boxes outside a Møller workshop" loading="lazy" draggable="false"><span class="lbl">Bekk × Møller</span></a></div></div>
+</section>
+
 </main>
-<footer class="lbl" style="padding: 18px var(--m) 22px; border-top: 1px solid #1E1E1E; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px">
-<span>© 2026 Tuva Eide</span>
-<a href="mailto:tuvacfeide@gmail.com" class="u">tuvacfeide@gmail.com</a>
-<a href="#top" class="u">Back to top ↑</a>
+<footer id="contact" class="ft" aria-labelledby="contact-title" style="scroll-margin-top: 52px">
+<div style="padding: clamp(56px, 7vw, 120px) var(--m) 0">
+<div class="lbl" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px"><h2 id="contact-title" style="font-weight: 800">Say hi</h2><span>Barcelona / Trondheim</span></div>
+<a href="mailto:tuvacfeide@gmail.com" class="ft-mail wv" aria-label="Email tuvacfeide@gmail.com"><span class="wl">t</span><span class="wl">u</span><span class="wl">v</span><span class="wl">a</span><span class="wl">c</span><span class="wl">f</span><span class="wl">e</span><span class="wl">i</span><span class="wl">d</span><span class="wl">e</span><span class="wl">@</span><span class="wl">g</span><span class="wl">m</span><span class="wl">a</span><span class="wl">i</span><span class="wl">l</span><span class="wl">.</span><span class="wl">c</span><span class="wl">o</span><span class="wl">m</span></a>
+<div class="ft-act"><button type="button" class="ft-b" data-dc-ref="copyRef" data-dc-on="click:copyMail">Copy email</button><a class="ft-b" href="https://www.linkedin.com/in/[your-profile]">LinkedIn ↗</a><a class="ft-b" href="Tuva-Eide-CV.pdf" target="_blank" rel="noopener">Download CV ↓</a></div>
+</div>
+<div class="lbl" style="margin-top: clamp(40px, 5vw, 72px); padding: 18px var(--m) 22px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px"><span>© 2026 Tuva Eide</span><span>Industrial design × business</span><a href="#top" class="u">Back to top ↑</a></div>
 </footer>
 </div>
 </div>
@@ -99,9 +113,56 @@ a{color:#1E1E1E;text-decoration:none} a:hover{color:#1E1E1E} a:focus-visible{out
 class Component extends DCLogic {
   state = { q: 0 };
 
-  componentDidMount() { this.setupReveal(); }
+  /* The top bar slides away while you scroll down, and comes back when you scroll up or move the mouse to the top of the screen. */
+  setupHeader() {
+    const h = (this._el || {}).hdr, w = window;
+    if (!h) return;
+    h.querySelectorAll('nav a').forEach((a) => a.addEventListener('click', () => { const t = h.querySelector('.mn-t'); if (t) t.checked = false; }));
+    let last = w.scrollY || 0, q = 0;
+    const show = () => h.classList.remove('hdr-off');
+    const onScroll = () => {
+      if (q) return;
+      q = requestAnimationFrame(() => {
+        q = 0;
+        const y = w.scrollY || 0;
+        if (y < 80) show();
+        else if (y > last + 4 && !h.matches(':hover')) h.classList.add('hdr-off');
+        else if (y < last - 4) show();
+        last = y;
+      });
+    };
+    const onMove = (e) => { if (e.clientY < 72) show(); };
+    w.addEventListener('scroll', onScroll, { passive: true });
+    w.addEventListener('mousemove', onMove, { passive: true });
+    this.hdrOff = () => { w.removeEventListener('scroll', onScroll); w.removeEventListener('mousemove', onMove); cancelAnimationFrame(q); };
+  }
 
-  componentWillUnmount() { if (this.rio) this.rio.disconnect(); }
+  /* "Behind the work": two rows of process photos that slide sideways, in opposite directions, as the page scrolls. */
+  setupBehind() {
+    const E = this._el || {}, S = E.bw, A = E.bwA, B = E.bwB, w = window;
+    if (!S || !A || !B) return;
+    if (w.matchMedia && w.matchMedia('(prefers-reduced-motion: reduce)').matches) { S.classList.add('bw-still'); return; }
+    const upd = () => {
+      const r = S.getBoundingClientRect(), vh = w.innerHeight || 800;
+      const p = Math.max(0, Math.min(1, (vh - r.top) / (vh + r.height)));
+      const ra = Math.max(0, A.scrollWidth - S.clientWidth), rb = Math.max(0, B.scrollWidth - S.clientWidth);
+      A.style.transform = 'translate3d(' + (-p * ra).toFixed(1) + 'px,0,0)';
+      B.style.transform = 'translate3d(' + (-(1 - p) * rb).toFixed(1) + 'px,0,0)';
+    };
+    let q = 0;
+    const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; upd(); }); };
+    w.addEventListener('scroll', on, { passive: true });
+    w.addEventListener('resize', on);
+    Array.from(S.querySelectorAll('img')).forEach((im) => im.addEventListener('load', on));
+    upd();
+    this.bwOff = () => { w.removeEventListener('scroll', on); w.removeEventListener('resize', on); cancelAnimationFrame(q); };
+  }
+
+  componentDidMount() { this.setupHeader(); this.setupReveal(); this.setupBehind(); }
+
+  componentWillUnmount() {
+    if (this.bwOff) this.bwOff();
+    if (this.hdrOff) this.hdrOff(); if (this.rio) this.rio.disconnect(); }
 
   /* Words slide up and blocks fade in as they come into view, the same as on the project pages. */
   setupReveal() {
@@ -112,6 +173,12 @@ class Component extends DCLogic {
     els.forEach((el) => this.rio.observe(el));
   }
 
+  ref(n) {
+    this._rf = this._rf || {}; this._el = this._el || {};
+    if (!this._rf[n]) this._rf[n] = (el) => { this._el[n] = el; };
+    return this._rf[n];
+  }
+
   renderVals() {
     const q = (this.state || {}).q ?? 0, out = { accent: this.props.accent ?? '#BB2649' };
     [0, 1].forEach((k) => {
@@ -119,6 +186,7 @@ class Component extends DCLogic {
       out['qPr_q' + k] = String(q === k);
       out['qGo_q' + k] = () => { if ((this.state || {}).q !== k) this.setState({ q: k }); };
     });
+    out.hdrRef = this.ref('hdr'); out.copyRef = this.ref('copy'); out.copyMail = () => { const b = (this._el || {}).copy, done = (t) => { if (!b) return; b.textContent = t; clearTimeout(this._cpT); this._cpT = setTimeout(() => { b.textContent = 'Copy email'; }, 1800); }; try { navigator.clipboard.writeText('tuvacfeide@gmail.com').then(() => done('Copied ✓'), () => { window.location.href = 'mailto:tuvacfeide@gmail.com'; }); } catch (e) { window.location.href = 'mailto:tuvacfeide@gmail.com'; } }; out.bwRef = this.ref('bw'); out.bwA = this.ref('bwA'); out.bwB = this.ref('bwB');
     return out;
   }
 }

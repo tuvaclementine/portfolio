@@ -11,6 +11,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&amp;display=swap" rel="stylesheet">
 <style>
+@media (max-width:760px){header.hdr{z-index:60 !important} .card .ct,.card .cs,.mp-tx,.bw-t .lbl{opacity:1 !important;transform:none !important}}
+.mn-t{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px} .mn-b{display:none} @media (max-width:760px){header.hdr>div{flex-wrap:nowrap !important;position:relative} .mn-b{display:inline-flex;flex-direction:column;justify-content:center;gap:6px;width:44px;height:44px;margin-right:-10px;padding:0 10px;cursor:pointer} .mn-b i{display:block;height:1.5px;background:#1E1E1E;transition:transform .3s cubic-bezier(.2,.7,.1,1),opacity .2s} .mn-t:checked+.mn-b i:nth-child(1){transform:translateY(3.75px) rotate(45deg)} .mn-t:checked+.mn-b i:nth-child(2){transform:translateY(-3.75px) rotate(-45deg)} .mn-t:focus-visible+.mn-b{outline:2px solid #1E1E1E;outline-offset:2px} header.hdr nav{display:none !important;position:absolute;left:0;right:0;top:100%;background:#F4F4F2;border-bottom:1px solid #1E1E1E;padding:8px var(--m) 20px;flex-direction:column !important;gap:0 !important} header.hdr nav a{font-size:clamp(28px,8vw,40px) !important;letter-spacing:-.03em !important;text-transform:none !important;font-weight:400;padding:10px 0 !important} .mn-t:checked~nav{display:flex !important}}
+@media (max-width:760px){figure[style*="width: "],.fu[style*="width: "]{width:auto !important;max-width:100% !important;height:auto !important}}
 body{margin:0;-webkit-font-smoothing:antialiased} *{box-sizing:border-box} :root{--m:clamp(16px,2.2vw,32px)} p,h1,h2,h3,dl,dd,ul,figure{margin:0} ul{padding:0;list-style:none}
 a{color:#1E1E1E;text-decoration:none} a:hover{color:#1E1E1E} a:focus-visible{outline:2px solid currentColor;outline-offset:3px} .u:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 .hd{overflow:visible} .hd path{fill:none;stroke:currentColor;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
@@ -18,10 +21,11 @@ a{color:#1E1E1E;text-decoration:none} a:hover{color:#1E1E1E} a:focus-visible{out
 .nx{transition:background-color .45s,color .45s} .nx:hover,.nx:focus-visible{background:#1E1E1E !important;color:#F4F4F2 !important} .nxi img{transition:transform .8s cubic-bezier(.2,.7,.1,1)} .nx:hover .nxi img{transform:scale(1.08) rotate(-2deg)}
 .nxa{animation:nudge 1.6s ease-in-out infinite;transition:background-color .45s,color .45s} .nx:hover .nxa{animation:none;transform:translateX(14px);background:#F4F4F2 !important;color:#1E1E1E !important} @keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(8px)}} .film:hover .t{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
 .ld *{fill:none;stroke:#1E1E1E;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
-.mp{--cw:clamp(240px,27vw,400px)} .mp-x{display:flex;gap:16px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-padding-left:var(--m);padding:0 var(--m);scrollbar-width:none;cursor:grab;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch} .mp-x::-webkit-scrollbar{display:none} .mp-x::after{content:'';flex:0 0 1px} .mp-x.drag{cursor:grabbing;scroll-snap-type:none;user-select:none;-webkit-user-select:none} .mp-card{flex:0 0 var(--cw);scroll-snap-align:start;display:block;color:#1E1E1E} .mp-im{display:block;overflow:hidden;aspect-ratio:4/3;background:#E4E4E0} .mp-im img{display:block;width:100%;height:100%;object-fit:cover;-webkit-user-drag:none;transition:transform .8s cubic-bezier(.2,.7,.1,1)} .mp-card:hover .mp-im img,.mp-card:focus-visible .mp-im img{transform:scale(1.04)} .mp-tx{display:block;padding-top:14px} .mp-tx b{display:block;font-size:clamp(20px,1.8vw,28px);font-weight:500;line-height:1.1;letter-spacing:-.03em;transition:color .25s} .mp-card:hover .mp-tx b,.mp-card:focus-visible .mp-tx b{color:#BB2649} .mp-tx .lbl{display:block;margin-top:6px} .mp-pr{position:relative;height:1px;margin:clamp(28px,3vw,44px) var(--m) 0;background:#CFCFCB} .mp-pr i{position:absolute;top:-1px;left:0;height:3px;width:20%;background:#1E1E1E;transition:left .15s linear,width .15s linear} .mp-b{appearance:none;border:1px solid #1E1E1E;border-radius:50%;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;background:none;padding:0;font:inherit;font-size:18px;color:inherit;cursor:pointer;transition:background .2s,color .2s,opacity .2s} .mp-b:hover{background:#1E1E1E;color:#F4F4F2} .mp-b[disabled]{opacity:.25;cursor:default;background:none;color:inherit}
+.mp{--cw:clamp(240px,27vw,400px)} .mp-x{display:flex;gap:16px;overflow-x:auto;overflow-y:hidden;padding:0 var(--m);scrollbar-width:none;cursor:grab;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch} .mp-x::-webkit-scrollbar{display:none} .mp-x::after{content:'';flex:0 0 1px} .mp-x.drag{cursor:grabbing;user-select:none;-webkit-user-select:none} .mp-card{flex:0 0 var(--cw);scroll-snap-align:start;display:block;color:#1E1E1E} .mp-im{display:block;overflow:hidden;aspect-ratio:4/3;background:#E4E4E0} .mp-im img{display:block;width:100%;height:100%;object-fit:cover;-webkit-user-drag:none;transition:transform .8s cubic-bezier(.2,.7,.1,1)} .mp-card:hover .mp-im img,.mp-card:focus-visible .mp-im img{transform:scale(1.04)} .mp-tx{display:block;padding-top:14px;opacity:0;transform:translateY(-6px);transition:opacity .35s ease,transform .45s cubic-bezier(.2,.7,.1,1)} .mp-card:hover .mp-tx,.mp-card:focus-visible .mp-tx{opacity:1;transform:none} @media (hover:none){.mp-tx{opacity:1;transform:none}} .mp-tx b{display:block;font-size:clamp(20px,1.8vw,28px);font-weight:500;line-height:1.1;letter-spacing:-.03em;transition:color .25s} .mp-card:hover .mp-tx b,.mp-card:focus-visible .mp-tx b{color:#BB2649} .mp-tx .lbl{display:block;margin-top:6px} .mp-pr{position:relative;height:1px;margin:clamp(28px,3vw,44px) var(--m) 0;background:#CFCFCB} .mp-pr i{position:absolute;top:-1px;left:0;height:3px;width:20%;background:#1E1E1E;transition:left .15s linear,width .15s linear} .mp-b{appearance:none;border:1px solid #1E1E1E;border-radius:50%;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;background:none;padding:0;font:inherit;font-size:18px;color:inherit;cursor:pointer;transition:background .2s,color .2s,opacity .2s} .mp-b:hover{background:#1E1E1E;color:#F4F4F2} 
 @media (max-width:760px){.g12>*{grid-column:1/-1 !important} .facts{grid-template-columns:repeat(2,minmax(0,1fr)) !important} .gal{grid-template-columns:minmax(0,1fr) !important}}
 .w{display:inline-block;overflow:hidden;vertical-align:top;padding:.14em .1em .24em;margin:-.14em -.1em -.24em} .w>span{display:inline-block;} .rvon .w>span{transform:translateY(140%);transition:transform 1.1s cubic-bezier(.16,.84,.3,1);transition-delay:calc(var(--i) * 40ms)} .rvon .in .w>span{transform:none} .rvon .fu{opacity:0;transform:translateY(32px);transition:opacity 1s ease,transform 1.2s cubic-bezier(.16,.84,.3,1)} .rvon .fu.in{opacity:1;transform:none} .im{display:block;overflow:hidden} .im img{transition:transform 1.2s cubic-bezier(.16,.84,.3,1)} figure:hover .im img{transform:scale(1.025)} @media (max-width:760px){.r12>*{grid-column:1/-1 !important;margin-top:0 !important}} ::selection{background:#BB2649;color:#F4F4F2}@media (prefers-reduced-motion
 :reduce){.w>span,.fu{transform:none !important;opacity:1 !important}}
+header.hdr{transition:transform .4s cubic-bezier(.2,.7,.1,1)} header.hdr.hdr-off{transform:translateY(calc(-100% - 2px))} header.hdr:focus-within{transform:none} @media (prefers-reduced-motion:reduce){header.hdr{transition:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none !important;animation:none !important}}
 </style>
 </head>
@@ -29,12 +33,13 @@ a{color:#1E1E1E;text-decoration:none} a:hover{color:#1E1E1E} a:focus-visible{out
 <div id="dc-root">
 
 <div id="top" style="background: #F4F4F2; color: #1E1E1E; font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; min-height: 100vh">
-<header style="position: sticky; top: 0; z-index: 40; background: #F4F4F2; border-bottom: 1px solid #1E1E1E">
+<header data-dc-ref="hdrRef" class="hdr" style="position: sticky; top: 0; z-index: 40; background: #F4F4F2; border-bottom: 1px solid #1E1E1E">
 <div style="padding: 0 var(--m); min-height: 52px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 24px">
 <a href="index.html" class="lbl" style="font-size: 15px"><strong style="font-weight: 800">Tuva Eide</strong></a>
+<input type="checkbox" id="mn" class="mn-t" aria-label="Open the menu"><label for="mn" class="mn-b" aria-hidden="true"><i></i><i></i></label>
 <nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 0 24px">
 <a href="index.html#work" class="lbl u" style="padding: 14px 0">Work</a>
-<a href="index.html#skills" class="lbl u" style="padding: 14px 0">Skills</a>
+<a href="about.html#skills" class="lbl u" style="padding: 14px 0">Skills</a>
 <a href="about.html" class="lbl u" style="padding: 14px 0">About</a>
 <a href="mailto:tuvacfeide@gmail.com" class="lbl u" style="padding: 14px 0">Contact</a>
 </nav>
@@ -43,7 +48,7 @@ a{color:#1E1E1E;text-decoration:none} a:hover{color:#1E1E1E} a:focus-visible{out
 
 <main>
 <section style="padding: clamp(40px, 6vw, 96px) var(--m) 0">
-<div class="lbl" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-bottom: 14px; border-bottom: 1px solid #1E1E1E">
+<div class="lbl" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-bottom: 14px">
 <a href="index.html" class="u" style="font-weight: 800">← All work</a>
 <span style="color: #BB2649; font-weight: 800">Strategy &amp; Digital</span>
 </div>
@@ -60,21 +65,21 @@ a{color:#1E1E1E;text-decoration:none} a:hover{color:#1E1E1E} a:focus-visible{out
 </dl>
 </section>
 <figure data-fu="" class="fu" style="margin-top: clamp(48px, 6vw, 96px)"><span class="im"><img src="f7f5e5da3c5447deda6eafe5912f2888.jpg" alt="The IFM concept for Politiet" style="display: block; width: 100%; height: auto; background: #E4E4E0"></span></figure>
-<div class="r12" style="margin-top: clamp(72px, 9vw, 152px); padding: 0 var(--m); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 16px; row-gap: clamp(24px, 3vw, 48px); align-items: start"><div data-fu="" class="fu" style="grid-column: 1 / span 6"><h2 class="lbl" style="font-weight: 800; padding-top: 14px; border-top: 1px solid #1E1E1E">01 Challenge</h2><p style="margin-top: 18px; font-size: clamp(20px, 1.9vw, 28px); line-height: 1.35; font-weight: 300; letter-spacing: -0.01em">Norway guards the outer Schengen border along more than 100,000 kilometres of coastline. Boats over 15 metres carry tracking and report their arrival in advance. Leisure boats don’t, and if the skipper doesn’t know the rules, the boat is invisible. In our survey, close to half of leisure skippers didn’t know the rules for entering Schengen.</p></div><figure data-fu="" class="fu" style="grid-column: 9 / span 4"><span class="im"><img src="59dd60df9c82bf87b2ed1c932cb1f7b7.jpg" alt="Border police at work in the arrivals area at Værnes" loading="lazy" style="display: block; width: 100%; height: auto; background: #E4E4E0"></span><figcaption class="lbl" style="margin-top: 10px">Border police at work in the arrivals area at Værnes</figcaption></figure></div>
+<div class="r12" style="margin-top: clamp(72px, 9vw, 152px); padding: 0 var(--m); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 16px; row-gap: clamp(24px, 3vw, 48px); align-items: start"><div data-fu="" class="fu" style="grid-column: 1 / span 6"><h2 class="lbl" style="font-weight: 800; padding-top: 14px">01 Challenge</h2><p style="margin-top: 18px; font-size: clamp(20px, 1.9vw, 28px); line-height: 1.35; font-weight: 300; letter-spacing: -0.01em">Norway guards the outer Schengen border along more than 100,000 kilometres of coastline. Boats over 15 metres carry tracking and report their arrival in advance. Leisure boats don’t, and if the skipper doesn’t know the rules, the boat is invisible. In our survey, close to half of leisure skippers didn’t know the rules for entering Schengen.</p></div><figure data-fu="" class="fu" style="grid-column: 9 / span 4"><span class="im"><img src="59dd60df9c82bf87b2ed1c932cb1f7b7.jpg" alt="Border police at work in the arrivals area at Værnes" loading="lazy" style="display: block; width: 100%; height: auto; background: #E4E4E0"></span><figcaption class="lbl" style="margin-top: 10px">Border police at work in the arrivals area at Værnes</figcaption></figure></div>
 <div class="r12" style="margin-top: clamp(72px, 9vw, 152px); padding: 0 var(--m); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 16px; row-gap: clamp(24px, 3vw, 48px); align-items: start"><div style="grid-column: 3 / span 9"><p data-rv="" class="rv" style="font-size: clamp(56px, 9vw, 150px); font-weight: 400; line-height: 1.02; color: #BB2649; letter-spacing: -0.045em"><span class="w"><span style="--i: 0">“A</span></span> <span class="w"><span style="--i: 1">black</span></span> <span class="w"><span style="--i: 2">hole.”</span></span></p><p class="lbl" style="margin-top: 18px">How people in the harbour authority and the Coast Guard described leisure boats at the border</p></div></div>
-<div class="r12" style="margin-top: clamp(72px, 9vw, 152px); padding: 0 var(--m); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 16px; row-gap: clamp(24px, 3vw, 48px); align-items: start"><figure data-fu="" class="fu" style="grid-column: 1 / span 4"><span class="im"><img src="6b8cfa22964f397669f36771e2e89e70.jpg" alt="Two students posing by a customs station sign" loading="lazy" style="display: block; width: 100%; height: auto; background: #E4E4E0"></span><figcaption class="lbl" style="margin-top: 10px">Field day with the border police at Værnes</figcaption></figure><figure data-fu="" class="fu" style="grid-column: 5 / span 4; margin-top: clamp(48px, 8vw, 140px)"><span class="im"><img src="dc27cb73da14d8ad3ab104bee9f92394.jpg" alt="Workshop table with sketches and a Lego boat" loading="lazy" style="display: block; width: 100%; height: auto; background: #E4E4E0"></span><figcaption class="lbl" style="margin-top: 10px">Mapping the journey into Norway with sketches and a Lego boat</figcaption></figure><div data-fu="" class="fu" style="grid-column: 9 / span 4"><h2 class="lbl" style="font-weight: 800; padding-top: 14px; border-top: 1px solid #1E1E1E">02 Process</h2><p style="margin-top: 18px; font-size: clamp(17px, 1.35vw, 20px); line-height: 1.55; font-weight: 400">Politiets IT-enhet asked us to put the weight on insight. We spent a day with the border police at Værnes, held seven in-depth interviews across the harbour authority, the Coast Guard, the Mapping Authority and a leisure sailor, and ran a survey in boating groups. Double Diamond was our framework, not a recipe, and we tested the form with an accessibility expert.</p></div></div>
+<div class="r12" style="margin-top: clamp(72px, 9vw, 152px); padding: 0 var(--m); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 16px; row-gap: clamp(24px, 3vw, 48px); align-items: start"><figure data-fu="" class="fu" style="grid-column: 1 / span 4"><span class="im"><img src="6b8cfa22964f397669f36771e2e89e70.jpg" alt="Two students posing by a customs station sign" loading="lazy" style="display: block; width: 100%; height: auto; background: #E4E4E0"></span><figcaption class="lbl" style="margin-top: 10px">Field day with the border police at Værnes</figcaption></figure><figure data-fu="" class="fu" style="grid-column: 5 / span 4; margin-top: clamp(48px, 8vw, 140px)"><span class="im"><img src="dc27cb73da14d8ad3ab104bee9f92394.jpg" alt="Workshop table with sketches and a Lego boat" loading="lazy" style="display: block; width: 100%; height: auto; background: #E4E4E0"></span><figcaption class="lbl" style="margin-top: 10px">Mapping the journey into Norway with sketches and a Lego boat</figcaption></figure><div data-fu="" class="fu" style="grid-column: 9 / span 4"><h2 class="lbl" style="font-weight: 800; padding-top: 14px">02 Process</h2><p style="margin-top: 18px; font-size: clamp(17px, 1.35vw, 20px); line-height: 1.55; font-weight: 400">Politiets IT-enhet asked us to put the weight on insight. We spent a day with the border police at Værnes, held seven in-depth interviews across the harbour authority, the Coast Guard, the Mapping Authority and a leisure sailor, and ran a survey in boating groups. Double Diamond was our framework, not a recipe, and we tested the form with an accessibility expert.</p></div></div>
 <figure data-fu="" class="fu" style="margin-top: clamp(72px, 9vw, 152px)"><span class="im"><img src="0f0a2b0f2f5a310b9a4e189b61f8cf6a.jpg" alt="Journey map comparing today’s practice with IFM, before, during and after arrival" style="display: block; width: 100%; height: auto; background: #E4E4E0"></span><figcaption class="lbl" style="margin-top: 10px; padding: 0 var(--m)">Today’s practice compared with IFM: before, during and after arrival</figcaption></figure>
 <div class="r12" style="margin-top: clamp(72px, 9vw, 152px); padding: 0 var(--m); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 16px; row-gap: clamp(24px, 3vw, 48px); align-items: start"><div style="grid-column: 1 / span 9"><p data-rv="" class="rv" style="font-size: clamp(30px, 3.8vw, 60px); font-weight: 400; line-height: 1.02; color: #BB2649; letter-spacing: -0.045em"><span class="w"><span style="--i: 0">Three</span></span> <span class="w"><span style="--i: 1">parts.</span></span> <span class="w"><span style="--i: 2">Each</span></span> <span class="w"><span style="--i: 3">works</span></span> <span class="w"><span style="--i: 4">on</span></span> <span class="w"><span style="--i: 5">its</span></span> <span class="w"><span style="--i: 6">own,</span></span> <span class="w"><span style="--i: 7">together</span></span> <span class="w"><span style="--i: 8">they</span></span> <span class="w"><span style="--i: 9">form</span></span> <span class="w"><span style="--i: 10">one</span></span> <span class="w"><span style="--i: 11">journey.</span></span></p></div></div>
-<div class="r12" style="margin-top: clamp(32px, 4vw, 56px); padding: 0 var(--m); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 16px; row-gap: clamp(24px, 3vw, 48px); align-items: start"><div data-fu="" class="fu" style="grid-column: 1 / span 4"><h2 class="lbl" style="font-weight: 800; padding-top: 14px; border-top: 1px solid #1E1E1E">The information page</h2><p style="margin-top: 18px; font-size: clamp(17px, 1.35vw, 20px); line-height: 1.55; font-weight: 400">Gathers rules that are spread across Customs, UDI and the Coastal Administration today, including which ports are approved for arrival.</p></div><div data-fu="" class="fu" style="grid-column: 5 / span 4"><h2 class="lbl" style="font-weight: 800; padding-top: 14px; border-top: 1px solid #1E1E1E">The pre-arrival form</h2><p style="margin-top: 18px; font-size: clamp(17px, 1.35vw, 20px); line-height: 1.55; font-weight: 400">Replaces phoning the police district. It tells the police who is on board, where they come from and where they will land.</p></div><div data-fu="" class="fu" style="grid-column: 9 / span 4"><h2 class="lbl" style="font-weight: 800; padding-top: 14px; border-top: 1px solid #1E1E1E">The SMS</h2><p style="margin-top: 18px; font-size: clamp(17px, 1.35vw, 20px); line-height: 1.55; font-weight: 400">Reaches every phone that crosses into Norwegian waters, the way a roaming text does, and points to the page and the form.</p></div></div>
+<div class="r12" style="margin-top: clamp(32px, 4vw, 56px); padding: 0 var(--m); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 16px; row-gap: clamp(24px, 3vw, 48px); align-items: start"><div data-fu="" class="fu" style="grid-column: 1 / span 4"><h2 class="lbl" style="font-weight: 800; padding-top: 14px">The information page</h2><p style="margin-top: 18px; font-size: clamp(17px, 1.35vw, 20px); line-height: 1.55; font-weight: 400">Gathers rules that are spread across Customs, UDI and the Coastal Administration today, including which ports are approved for arrival.</p></div><div data-fu="" class="fu" style="grid-column: 5 / span 4"><h2 class="lbl" style="font-weight: 800; padding-top: 14px">The pre-arrival form</h2><p style="margin-top: 18px; font-size: clamp(17px, 1.35vw, 20px); line-height: 1.55; font-weight: 400">Replaces phoning the police district. It tells the police who is on board, where they come from and where they will land.</p></div><div data-fu="" class="fu" style="grid-column: 9 / span 4"><h2 class="lbl" style="font-weight: 800; padding-top: 14px">The SMS</h2><p style="margin-top: 18px; font-size: clamp(17px, 1.35vw, 20px); line-height: 1.55; font-weight: 400">Reaches every phone that crosses into Norwegian waters, the way a roaming text does, and points to the page and the form.</p></div></div>
 <div class="r12" style="margin-top: clamp(72px, 9vw, 152px); padding: 0 var(--m); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 16px; row-gap: 16px; align-items: start"><figure data-fu="" class="fu" style="grid-column: 1 / span 3"><span class="im"><img src="6ab620f63bbbf2f218452f5b791cf58d.jpg" alt="Cover of the project brochure, Grensekontroll IFM" loading="lazy" style="display: block; width: 100%; height: auto; background: #E4E4E0"></span><figcaption class="lbl" style="margin-top: 10px">The brochure</figcaption></figure><figure data-fu="" class="fu" style="grid-column: 4 / span 3"><span class="im"><img src="852a76d1db38158d32ea3395e499e6a9.jpg" alt="Brochure page: the pre-arrival form on a phone" loading="lazy" style="display: block; width: 100%; height: auto; background: #E4E4E0"></span><figcaption class="lbl" style="margin-top: 10px">The pre-arrival form</figcaption></figure><figure data-fu="" class="fu" style="grid-column: 7 / span 3"><span class="im"><img src="7a70e4437e77fbc32b316c123d0661f0.jpg" alt="Brochure page: the SMS sent when a boat crosses into Norwegian waters" loading="lazy" style="display: block; width: 100%; height: auto; background: #E4E4E0"></span><figcaption class="lbl" style="margin-top: 10px">The SMS on arrival</figcaption></figure><figure data-fu="" class="fu" style="grid-column: 10 / span 3"><span class="im"><img src="0481429c0a73c808a66a157af27bde1a.jpg" alt="Brochure page: how the SMS, the information page and the form work together" loading="lazy" style="display: block; width: 100%; height: auto; background: #E4E4E0"></span><figcaption class="lbl" style="margin-top: 10px">How the three parts work together</figcaption></figure></div>
 
 
-<div class="r12" style="margin-top: clamp(72px, 9vw, 152px); padding: 0 var(--m); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 16px; row-gap: clamp(24px, 3vw, 48px); align-items: end"><div data-fu="" class="fu" style="grid-column: 1 / span 6"><h2 class="lbl" style="font-weight: 800; padding-top: 14px; border-top: 1px solid #1E1E1E">03 Result</h2><p style="margin-top: 18px; font-size: clamp(20px, 1.9vw, 28px); line-height: 1.35; font-weight: 300; letter-spacing: -0.01em">IFM, a three-part concept: an information page on politiet.no, a pre-arrival form that replaces phoning the police district, and an automatic SMS to every phone that crosses into Norwegian waters. We presented it to Politiets IT-enhet with a recommendation to pilot it in Trøndelag over a summer season.</p></div><figure data-fu="" class="fu" style="grid-column: 8 / span 5"><span class="im"><img src="27149e41cea17e60f1eb3c51507c4ad2.jpg" alt="The project group together" loading="lazy" style="display: block; width: 100%; height: auto; background: #E4E4E0"></span><figcaption class="lbl" style="margin-top: 10px">Design 6: Futures, spring 2026</figcaption></figure></div>
+<div class="r12" style="margin-top: clamp(72px, 9vw, 152px); padding: 0 var(--m); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 16px; row-gap: clamp(24px, 3vw, 48px); align-items: end"><div data-fu="" class="fu" style="grid-column: 1 / span 6"><h2 class="lbl" style="font-weight: 800; padding-top: 14px">03 Result</h2><p style="margin-top: 18px; font-size: clamp(20px, 1.9vw, 28px); line-height: 1.35; font-weight: 300; letter-spacing: -0.01em">IFM, a three-part concept: an information page on politiet.no, a pre-arrival form that replaces phoning the police district, and an automatic SMS to every phone that crosses into Norwegian waters. We presented it to Politiets IT-enhet with a recommendation to pilot it in Trøndelag over a summer season.</p></div><figure data-fu="" class="fu" style="grid-column: 8 / span 5"><span class="im"><img src="27149e41cea17e60f1eb3c51507c4ad2.jpg" alt="The project group together" loading="lazy" style="display: block; width: 100%; height: auto; background: #E4E4E0"></span><figcaption class="lbl" style="margin-top: 10px">Design 6: Futures, spring 2026</figcaption></figure></div>
 <nav aria-label="More projects" class="mp" style="margin-top: clamp(96px, 12vw, 200px); border-top: 1px solid #1E1E1E">
 <div class="lbl" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px var(--m) clamp(24px, 3vw, 44px)"><strong style="font-weight: 800">More projects</strong><span style="display: flex; gap: 10px"><button type="button" class="mp-b" aria-label="Previous projects" data-dc-on="click:prevMore">←</button><button type="button" class="mp-b" aria-label="Next projects" data-dc-on="click:nextMore">→</button></span></div>
-<div class="mp-x" data-dc-ref="trackRef"><a href="gotta-catch-em-all.html" class="mp-card"><span class="mp-im"><img src="5f7b68aa980cf82118e1a834a23f7bd4.jpg" alt="The finished arcade game" loading="lazy" draggable="false"></span><span class="mp-tx"><b>Gotta Catch ’Em All</b><span class="lbl">Physical · 2025</span></span></a><a href="magisk-krets.html" class="mp-card"><span class="mp-im"><img src="4cf7ecb01881d27f900e9f9aa449b0c2.jpg" alt="The Magisk krets exhibit" loading="lazy" draggable="false"></span><span class="mp-tx"><b>Magisk krets</b><span class="lbl">Physical · 2025</span></span></a><a href="gaming-controller.html" class="mp-card"><span class="mp-im"><img src="bf875a0a7f61a98f6c9889ce2b3ecfe7.jpg" alt="Render of the gaming controller" loading="lazy" draggable="false"></span><span class="mp-tx"><b>Gaming controller</b><span class="lbl">Physical · 2024</span></span></a><a href="bekk-moller.html" class="mp-card"><span class="mp-im"><img src="e90ccccc63884f0319cc3fb2be36e462.jpg" alt="Self-service key boxes outside a Møller workshop" loading="lazy" draggable="false"></span><span class="mp-tx"><b>Bekk × Møller</b><span class="lbl">Strategy &amp; Digital · 2026</span></span></a><a href="relevio.html" class="mp-card"><span class="mp-im"><img src="acf5acdffc1dcf5b78ff946d9e5ed343.jpg" alt="Relevio’s new website" loading="lazy" draggable="false"></span><span class="mp-tx"><b>Relevio</b><span class="lbl">Strategy &amp; Digital · 2025</span></span></a></div>
+<div class="mp-x" data-dc-ref="trackRef"><a href="gotta-catch-em-all.html" class="mp-card"><span class="mp-im"><img src="5f7b68aa980cf82118e1a834a23f7bd4.jpg" alt="The finished arcade game" loading="lazy" draggable="false"></span><span class="mp-tx"><b>Gotta Catch ’Em All</b><span class="lbl">Physical · 2025</span></span></a><a href="magisk-krets.html" class="mp-card"><span class="mp-im"><img src="4cf7ecb01881d27f900e9f9aa449b0c2.jpg" alt="The Magisk krets exhibit" loading="lazy" draggable="false"></span><span class="mp-tx"><b>Magisk krets</b><span class="lbl">Physical · 2025</span></span></a><a href="gaming-controller.html" class="mp-card"><span class="mp-im"><img src="bf875a0a7f61a98f6c9889ce2b3ecfe7.jpg" alt="Render of the gaming controller" loading="lazy" draggable="false"></span><span class="mp-tx"><b>Gaming controller</b><span class="lbl">Physical · 2024</span></span></a><a href="bekk-moller.html" class="mp-card"><span class="mp-im"><img src="e90ccccc63884f0319cc3fb2be36e462.jpg" alt="Self-service key boxes outside a Møller workshop" loading="lazy" draggable="false"></span><span class="mp-tx"><b>Bekk × Møller</b><span class="lbl">Strategy &amp; Digital · 2026</span></span></a><a href="relevio.html" class="mp-card"><span class="mp-im"><img src="acf5acdffc1dcf5b78ff946d9e5ed343.jpg" alt="Relevio’s new website" loading="lazy" draggable="false"></span><span class="mp-tx"><b>Relevio</b><span class="lbl">Strategy &amp; Digital · 2025</span></span></a><a data-dup="" aria-hidden="true" tabindex="-1" href="gotta-catch-em-all.html" class="mp-card"><span class="mp-im"><img src="5f7b68aa980cf82118e1a834a23f7bd4.jpg" alt="The finished arcade game" loading="lazy" draggable="false"></span><span class="mp-tx"><b>Gotta Catch ’Em All</b><span class="lbl">Physical · 2025</span></span></a><a data-dup="" aria-hidden="true" tabindex="-1" href="magisk-krets.html" class="mp-card"><span class="mp-im"><img src="4cf7ecb01881d27f900e9f9aa449b0c2.jpg" alt="The Magisk krets exhibit" loading="lazy" draggable="false"></span><span class="mp-tx"><b>Magisk krets</b><span class="lbl">Physical · 2025</span></span></a><a data-dup="" aria-hidden="true" tabindex="-1" href="gaming-controller.html" class="mp-card"><span class="mp-im"><img src="bf875a0a7f61a98f6c9889ce2b3ecfe7.jpg" alt="Render of the gaming controller" loading="lazy" draggable="false"></span><span class="mp-tx"><b>Gaming controller</b><span class="lbl">Physical · 2024</span></span></a><a data-dup="" aria-hidden="true" tabindex="-1" href="bekk-moller.html" class="mp-card"><span class="mp-im"><img src="e90ccccc63884f0319cc3fb2be36e462.jpg" alt="Self-service key boxes outside a Møller workshop" loading="lazy" draggable="false"></span><span class="mp-tx"><b>Bekk × Møller</b><span class="lbl">Strategy &amp; Digital · 2026</span></span></a><a data-dup="" aria-hidden="true" tabindex="-1" href="relevio.html" class="mp-card"><span class="mp-im"><img src="acf5acdffc1dcf5b78ff946d9e5ed343.jpg" alt="Relevio’s new website" loading="lazy" draggable="false"></span><span class="mp-tx"><b>Relevio</b><span class="lbl">Strategy &amp; Digital · 2025</span></span></a></div>
 <div class="mp-pr" aria-hidden="true"><i data-dc-ref="stripRef"></i></div>
-<div class="lbl" style="display: flex; justify-content: space-between; gap: 16px; padding: 16px var(--m) 24px"><span>Scroll sideways or drag</span><a href="index.html#work" class="u">All work</a></div>
+<div aria-hidden="true" style="height: clamp(24px, 3vw, 44px)"></div>
 </nav>
 </main>
 <footer class="lbl" style="padding: 18px var(--m) 22px; border-top: 1px solid #1E1E1E; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px">
@@ -95,7 +100,7 @@ class Component extends DCLogic {
   }
 
   renderVals() {
-    return {
+    return { hdrRef: this.ref('hdr'),
       accent: this.props.accent ?? '#BB2649',
       trackRef: this.ref('track'), stripRef: this.ref('strip'),
       prevMore: () => { if (this.moreBy) this.moreBy(-1); },
@@ -103,7 +108,31 @@ class Component extends DCLogic {
     };
   }
 
-  componentDidMount() { this.setupMore(); this.setupReveal(); }
+  /* The top bar slides away while you scroll down, and comes back when you scroll up or move the mouse to the top of the screen. */
+  setupHeader() {
+    const h = (this._el || {}).hdr, w = window;
+    if (!h) return;
+    h.querySelectorAll('nav a').forEach((a) => a.addEventListener('click', () => { const t = h.querySelector('.mn-t'); if (t) t.checked = false; }));
+    let last = w.scrollY || 0, q = 0;
+    const show = () => h.classList.remove('hdr-off');
+    const onScroll = () => {
+      if (q) return;
+      q = requestAnimationFrame(() => {
+        q = 0;
+        const y = w.scrollY || 0;
+        if (y < 80) show();
+        else if (y > last + 4 && !h.matches(':hover')) h.classList.add('hdr-off');
+        else if (y < last - 4) show();
+        last = y;
+      });
+    };
+    const onMove = (e) => { if (e.clientY < 72) show(); };
+    w.addEventListener('scroll', onScroll, { passive: true });
+    w.addEventListener('mousemove', onMove, { passive: true });
+    this.hdrOff = () => { w.removeEventListener('scroll', onScroll); w.removeEventListener('mousemove', onMove); cancelAnimationFrame(q); };
+  }
+
+  componentDidMount() { this.setupHeader(); this.setupMore(); this.setupReveal(); }
 
   /* Words slide up and pictures fade in as they come into view, a little like wearefirma.com. */
   setupReveal() {
@@ -116,59 +145,72 @@ class Component extends DCLogic {
 
 
   componentWillUnmount() {
+    if (this.hdrOff) this.hdrOff();
     cancelAnimationFrame(this.raf);
     if (this.rio) this.rio.disconnect();
     if (this.mpOff) this.mpOff();
   }
 
-  /* More projects: a plain sideways scroll. Swipe or use the trackpad, drag with the mouse, or use the arrows. */
+  /* More projects: drifts slowly to the right on its own. Swipe or use the trackpad, drag with the mouse, or use the arrows; it pauses while you do, and while you hover a project. */
   setupMore() {
     const E = this._el || {}, T = E.track, bar = E.strip, w = window;
     if (!T) return;
-    const step = () => { const c = T.querySelector('.mp-card'); return c ? c.getBoundingClientRect().width + 16 : 320; };
-    this.moreBy = (dir) => T.scrollBy({ left: dir * step(), behavior: 'smooth' });
-    const btns = Array.from(T.parentNode.querySelectorAll('.mp-b'));
+    const cards = Array.from(T.querySelectorAll('.mp-card'));
+    const n = cards.filter((c) => !c.hasAttribute('data-dup')).length;
+    const half = () => (cards[n] ? cards[n].offsetLeft - cards[0].offsetLeft : T.scrollWidth / 2);
+    const step = () => (cards[0] ? cards[0].getBoundingClientRect().width + 16 : 320);
+    const still = w.matchMedia && w.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let pos = T.scrollLeft, hold = 0, hover = false, d = null, moved = false, q = 0, last = 0, glide = null;
+    const wrap = () => { const h = half(); if (h > 0) { while (pos >= h) pos -= h; while (pos < 0) pos += h; } };
+    const pause = (ms) => { hold = Math.max(hold, performance.now() + ms); };
     const sync = () => {
-      const max = T.scrollWidth - T.clientWidth;
-      if (bar) {
-        const vis = T.scrollWidth ? T.clientWidth / T.scrollWidth : 1;
-        bar.style.width = (vis * 100).toFixed(2) + '%';
-        bar.style.left = (max > 0 ? (T.scrollLeft / max) * (1 - vis) * 100 : 0).toFixed(2) + '%';
-      }
-      if (btns[0]) btns[0].disabled = T.scrollLeft <= 2;
-      if (btns[1]) btns[1].disabled = T.scrollLeft >= max - 2;
+      if (!bar) return;
+      const h = half() || 1, vis = Math.min(1, T.clientWidth / h);
+      bar.style.width = (vis * 100).toFixed(2) + '%';
+      bar.style.left = (((pos % h) / h) * (1 - vis) * 100).toFixed(2) + '%';
     };
-    let d = null, moved = false;
+    const set = () => { wrap(); T.scrollLeft = pos; sync(); };
+    this.moreBy = (dir) => { glide = { from: pos, to: pos + dir * step(), t0: performance.now() }; pause(2500); };
+    const tick = (t) => {
+      q = requestAnimationFrame(tick);
+      const dt = Math.min(64, t - (last || t)); last = t;
+      if (d) return;
+      if (Math.abs(T.scrollLeft - Math.round(pos)) > 2 && !glide) { pos = T.scrollLeft; pause(2500); } // the visitor scrolled it
+      if (glide) {
+        const k = Math.min(1, (t - glide.t0) / 600), e = 1 - Math.pow(1 - k, 3);
+        pos = glide.from + (glide.to - glide.from) * e; set();
+        if (k >= 1) glide = null;
+        return;
+      }
+      if (still || hover || t < hold || document.hidden) return;
+      pos += dt * 0.03; // about 30 px a second
+      set();
+    };
     const down = (e) => {
       if (e.pointerType !== 'mouse' || e.button !== 0) return; // touch and trackpads scroll natively
-      d = { x: e.clientX, s: T.scrollLeft }; moved = false;
+      d = { x: e.clientX, s: pos }; moved = false; glide = null;
     };
     const move = (e) => {
       if (!d) return;
       const dx = e.clientX - d.x;
       if (!moved && Math.abs(dx) < 5) return;
       if (!moved) { moved = true; T.classList.add('drag'); }
-      T.scrollLeft = d.s - dx;
+      pos = d.s - dx; set();
     };
-    const up = () => {
-      if (!d) return;
-      d = null;
-      if (moved) {
-        const s = step(), target = Math.round(T.scrollLeft / s) * s;
-        T.classList.remove('drag');
-        T.scrollTo({ left: target, behavior: 'smooth' });
-      }
-    };
+    const up = () => { if (!d) return; d = null; if (moved) { T.classList.remove('drag'); pause(2500); } };
     const click = (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } };
+    const enter = () => { hover = true; }, leave = () => { hover = false; pause(800); };
     T.addEventListener('pointerdown', down);
     w.addEventListener('pointermove', move);
     w.addEventListener('pointerup', up);
     T.addEventListener('click', click, true);
     T.addEventListener('dragstart', (e) => e.preventDefault());
-    T.addEventListener('scroll', sync, { passive: true });
+    T.addEventListener('mouseenter', enter);
+    T.addEventListener('mouseleave', leave);
+    T.addEventListener('touchstart', () => pause(3000), { passive: true });
     w.addEventListener('resize', sync);
-    sync(); setTimeout(sync, 400);
-    this.mpOff = () => { w.removeEventListener('pointermove', move); w.removeEventListener('pointerup', up); w.removeEventListener('resize', sync); };
+    sync(); q = requestAnimationFrame(tick);
+    this.mpOff = () => { cancelAnimationFrame(q); w.removeEventListener('pointermove', move); w.removeEventListener('pointerup', up); w.removeEventListener('resize', sync); };
   }
 }
 </script>
