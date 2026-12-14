@@ -74,7 +74,7 @@ a{color:#1E1E1E;text-decoration:none} a:hover{color:#1E1E1E} a:focus-visible,but
 </header>
 
 <section data-dc-ref="heroRef" aria-label="Introduction" style="position: relative; padding: clamp(24px, 2.6vw, 40px) var(--m) 0">
-<p class="lbl hlbl" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-bottom: clamp(44px, 5vw, 80px)"><span>Welcome to my portfolio</span><span>It’s {{clock}} here in Barcelona</span></p>
+<p class="lbl hlbl" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-bottom: clamp(44px, 5vw, 80px)"><span>Welcome to my portfolio</span><span>It’s {{clock}} here in Norway</span></p>
 <div data-dc-ref="birdsRef" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; z-index: 50">
 <sc-for list="{{birds}}" as="b" hint-placeholder-count="5">
 <div class="bird" style="position: absolute; left: 0; top: 0; width: 96px; height: 96px; opacity: 0"></div>
@@ -146,7 +146,7 @@ a{color:#1E1E1E;text-decoration:none} a:hover{color:#1E1E1E} a:focus-visible,but
 
 <footer id="contact" class="ft" aria-labelledby="contact-title" style="scroll-margin-top: 52px">
 <div style="padding: clamp(56px, 7vw, 120px) var(--m) 0">
-<div class="lbl" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px"><h2 id="contact-title" style="font-weight: 800">Say hi</h2><span>It’s {{clock}} in Barcelona</span></div>
+<div class="lbl" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px"><h2 id="contact-title" style="font-weight: 800">Say hi</h2><span>It’s {{clock}} in Norway</span></div>
 <a href="mailto:tuvacfeide@gmail.com" class="ft-mail wv" aria-label="Email tuvacfeide@gmail.com"><span class="wl">t</span><span class="wl">u</span><span class="wl">v</span><span class="wl">a</span><span class="wl">c</span><span class="wl">f</span><span class="wl">e</span><span class="wl">i</span><span class="wl">d</span><span class="wl">e</span><span class="wl">@</span><span class="wl">g</span><span class="wl">m</span><span class="wl">a</span><span class="wl">i</span><span class="wl">l</span><span class="wl">.</span><span class="wl">c</span><span class="wl">o</span><span class="wl">m</span></a>
 <div class="ft-act"><button type="button" class="ft-b" data-dc-ref="copyRef" data-dc-on="click:copyMail">Copy email</button><a class="ft-b" href="https://www.linkedin.com/in/[your-profile]">LinkedIn ↗</a><a class="ft-b" href="Tuva-Eide-CV.pdf" target="_blank" rel="noopener">Download CV ↓</a></div>
 </div>
@@ -228,9 +228,9 @@ class Component extends DCLogic {
     };
   }
 
-  // Local time in Barcelona, refreshed every 20 seconds.
+  // Local time in Norway, refreshed every 20 seconds.
   clock() {
-    try { return new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', hour: '2-digit', minute: '2-digit' }).format(new Date()); }
+    try { return new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Oslo', hour: '2-digit', minute: '2-digit' }).format(new Date()); }
     catch (e) { return '[time]'; }
   }
 
