@@ -10,7 +10,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Caveat:wght@500..700&amp;family=IBM+Plex+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
-<style>
+<style>.vcur{position:fixed;left:-48px;top:-48px;width:96px;height:96px;z-index:9999;pointer-events:none} .vcur span{display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:50%;background:#BB2649;color:#F4F4F2;font:700 12px/1 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;transform:scale(.1);opacity:0;transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .2s ease} .vcur.on span{transform:scale(1);opacity:1} @media (hover:hover) and (pointer:fine){a.card,a.mp-card,a.bw-t{cursor:none}} 
 .fold{display:flex;flex-direction:column;min-height:var(--fh)} .fold>.g12{margin-top:auto !important;padding-top:clamp(40px,4.4vw,72px)} .fold .hpic{display:flex;justify-content:flex-end} .fold .hpic img{height:calc(var(--fh) * .4) !important;width:auto !important;max-width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
 @media (max-width:760px){header.hdr{z-index:60 !important} .card .ct,.card .cs,.mp-tx,.bw-t .lbl{opacity:1 !important;transform:none !important}}
 @media (max-width:760px){.hlbl{display:none !important} h1[aria-label^="Hi"]{margin-top:clamp(56px,16vw,72px)} .hpic{order:-1;width:56%;max-width:240px;justify-self:end;margin-left:auto}}
@@ -272,7 +272,29 @@ class Component extends DCLogic {
     this.hdrOff = () => { w.removeEventListener('scroll', onScroll); w.removeEventListener('mousemove', onMove); cancelAnimationFrame(q); };
   }
 
-  componentDidMount() { this.setupHeader(); this.setupFold();
+  /* Over a project, the cursor grows into a round "View" badge that follows the mouse (mouse and trackpad only). */
+  setupCursor() {
+    const w = window, d = document;
+    if (!w.matchMedia || !w.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    const SEL = 'a.card, a.mp-card, a.bw-t';
+    const c = d.createElement('div');
+    c.className = 'vcur'; c.setAttribute('aria-hidden', 'true'); c.innerHTML = '<span>View</span>';
+    d.body.appendChild(c);
+    const k = w.matchMedia('(prefers-reduced-motion: reduce)').matches ? 1 : 0.28;
+    let x = -300, y = -300, cx = x, cy = y, on = false, raf = 0;
+    const draw = () => { c.style.transform = 'translate(' + cx + 'px,' + cy + 'px)'; };
+    const loop = () => { cx += (x - cx) * k; cy += (y - cy) * k; draw(); raf = Math.abs(x - cx) + Math.abs(y - cy) > 0.3 ? requestAnimationFrame(loop) : 0; };
+    const set = (el) => { const t = !!(el && el.closest && el.closest(SEL)); if (t !== on) { on = t; c.classList.toggle('on', on); } };
+    const move = (e) => { x = e.clientX; y = e.clientY; if (!on) { cx = x; cy = y; draw(); } else if (!raf) raf = requestAnimationFrame(loop); set(e.target); };
+    const scr = () => set(d.elementFromPoint(x, y));
+    const leave = () => { on = false; c.classList.remove('on'); };
+    d.addEventListener('mousemove', move, { passive: true });
+    w.addEventListener('scroll', scr, { passive: true });
+    d.documentElement.addEventListener('mouseleave', leave); w.addEventListener('blur', leave);
+    this.curOff = () => { d.removeEventListener('mousemove', move); w.removeEventListener('scroll', scr); d.documentElement.removeEventListener('mouseleave', leave); w.removeEventListener('blur', leave); cancelAnimationFrame(raf); c.remove(); };
+  }
+
+  componentDidMount() { this.setupCursor(); this.setupHeader(); this.setupFold();
     this.setupReveal();
     const w = window, E = this._el || {};
     this.rm = !!(w.matchMedia && w.matchMedia('(prefers-reduced-motion: reduce)').matches);
@@ -341,7 +363,7 @@ class Component extends DCLogic {
     if (pp.birds !== this.props.birds) this.layoutBirds();
   }
 
-  componentWillUnmount() {
+  componentWillUnmount() { if (this.curOff) this.curOff();
     if (this.foldOff) this.foldOff();
     if (this.hdrOff) this.hdrOff();
     const w = window;
